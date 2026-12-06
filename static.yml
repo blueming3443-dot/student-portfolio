@@ -3,25 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>윤서하 | 솔담대학교 경영정보학과 데이터 포트폴리오 (가상 예시)</title>
+  <meta name="description" content="솔담대학교 경영정보학과 윤서하 데이터 분석 포트폴리오 (가상 샘플)" />
+  <title>윤서하 | 데이터 분석 포트폴리오 · 모아빛에너지 지원</title>
   <style>
     :root {
       --cream-bg: #FAF7F0;
-      --cream-surface: #FFFDF9;
-      --cream-card: #F3EDE0;
-      --cream-border: #DFD6C3;
-      --green-deep: #1B4332;
-      --green-mid: #2D6A4F;
-      --green-soft: #40916C;
-      --green-tint: #E7F0EA;
-      --text-main: #18261E;
-      --text-muted: #4A5B51;
-      --wood-accent: #B8824A;
-      --shadow-sm: 0 2px 8px rgba(27, 67, 50, 0.06);
-      --shadow-md: 0 10px 26px rgba(27, 67, 50, 0.09);
-      --radius-lg: 18px;
-      --radius-md: 12px;
-      --radius-sm: 8px;
+      --cream-surface: #F3EDE0;
+      --cream-card: #FFFDF8;
+      --green-deep: #163A28;
+      --green-primary: #1F4E37;
+      --green-mid: #2E6F4E;
+      --green-soft: #DCE8DF;
+      --green-border: #C4D6C9;
+      --accent-amber: #C58347;
+      --text-main: #182920;
+      --text-muted: #4B6054;
+      --shadow-sm: 0 6px 18px rgba(22, 58, 40, 0.07);
+      --shadow-md: 0 14px 32px rgba(22, 58, 40, 0.11);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 9px;
+      --container-max: 1120px;
     }
 
     * {
@@ -31,39 +33,53 @@
     }
 
     html {
-      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif;
-      background-color: var(--cream-bg);
-      color: var(--text-main);
-      line-height: 1.65;
-      word-break: keep-all;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
     }
 
     body {
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
       background-color: var(--cream-bg);
       color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* 가상 이력 고지 상단 배너 */
-    .fictional-notice {
-      background-color: var(--green-deep);
-      color: var(--cream-bg);
-      font-size: 0.84rem;
-      text-align: center;
-      padding: 0.6rem 1rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    a {
+      color: inherit;
+      text-decoration: none;
     }
 
-    .fictional-notice strong {
-      color: #D8F3DC;
-      font-weight: 700;
+    button {
+      font-family: inherit;
+      cursor: pointer;
     }
 
-    /* 공통 컨테이너 */
     .container {
       width: 100%;
-      max-width: 1120px;
+      max-width: var(--container-max);
       margin: 0 auto;
-      padding: 0 1.25rem;
+      padding: 0 22px;
+    }
+
+    /* 상단 가상 이력 안내 배너 */
+    .fictional-banner {
+      background-color: var(--green-deep);
+      color: var(--cream-bg);
+      font-size: 0.82rem;
+      text-align: center;
+      padding: 8px 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .fictional-banner span {
+      display: inline-block;
+      background: rgba(250, 247, 240, 0.14);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-right: 6px;
+      font-weight: 600;
     }
 
     /* 헤더 및 내비게이션 */
@@ -71,479 +87,441 @@
       position: sticky;
       top: 0;
       z-index: 40;
-      background-color: rgba(250, 247, 240, 0.96);
-      border-bottom: 1px solid var(--cream-border);
+      background-color: rgba(250, 247, 240, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--green-border);
     }
 
     .header-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 68px;
-      gap: 1rem;
+      height: 68px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 0.6rem;
-      text-decoration: none;
-      color: var(--green-deep);
+      gap: 10px;
       font-weight: 800;
-      font-size: 1.12rem;
-      letter-spacing: -0.02em;
+      font-size: 1.08rem;
+      color: var(--green-deep);
     }
 
     .brand-mark {
-      display: inline-block;
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background-color: var(--green-mid);
-      border: 2px solid var(--green-deep);
-    }
-
-    .brand-tag {
-      font-size: 0.74rem;
-      font-weight: 600;
-      background-color: var(--green-tint);
-      color: var(--green-deep);
-      padding: 0.16rem 0.52rem;
-      border-radius: 999px;
-      border: 1px solid #C5D8CC;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--green-deep);
+      color: var(--cream-bg);
+      display: grid;
+      place-items: center;
+      font-size: 0.92rem;
+      font-weight: 700;
     }
 
     .nav-list {
       display: flex;
       align-items: center;
+      gap: 26px;
       list-style: none;
-      gap: 1.6rem;
     }
 
-    .nav-list a {
-      text-decoration: none;
-      color: var(--text-main);
-      font-weight: 600;
+    .nav-link {
       font-size: 0.95rem;
-      padding: 0.35rem 0.2rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      padding: 6px 2px;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s ease, border-color 0.2s ease;
     }
 
-    .nav-list a:hover,
-    .nav-list a:focus {
-      color: var(--green-mid);
-      text-decoration: underline;
-      text-underline-offset: 6px;
+    .nav-link:hover,
+    .nav-link:focus-visible,
+    .nav-link.active {
+      color: var(--green-deep);
+      border-bottom-color: var(--green-deep);
     }
 
     .menu-toggle {
       display: none;
-      background-color: var(--cream-surface);
-      border: 1px solid var(--cream-border);
+      background: var(--cream-card);
+      border: 1px solid var(--green-border);
       color: var(--green-deep);
       border-radius: var(--radius-sm);
-      padding: 0.48rem 0.78rem;
+      padding: 8px 12px;
       font-size: 0.92rem;
       font-weight: 700;
-      cursor: pointer;
     }
 
-    /* 소개 (Hero) 영역 */
+    /* 소개 (Hero) 섹션 */
     .hero-section {
-      padding: 4rem 0 3.5rem;
-      border-bottom: 1px solid var(--cream-border);
+      padding: 56px 0 68px;
+      border-bottom: 1px solid var(--green-border);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
+      grid-template-columns: 1.08fr 0.92fr;
       align-items: center;
-      gap: 2.5rem;
+      gap: 40px;
     }
 
-    .hero-content {
-      min-width: 0;
+    .hero-copy {
+      position: relative;
+      z-index: 2;
     }
 
-    .hero-badge {
+    .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      background-color: var(--green-tint);
+      gap: 8px;
+      background-color: var(--green-soft);
       color: var(--green-deep);
-      border: 1px solid #C6DACD;
-      border-radius: 999px;
-      padding: 0.38rem 0.9rem;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       font-weight: 700;
-      margin-bottom: 1.2rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
     }
 
     .hero-title {
-      font-size: 2.35rem;
-      line-height: 1.26;
-      letter-spacing: -0.03em;
-      color: var(--green-deep);
+      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+      line-height: 1.28;
       font-weight: 800;
-      margin-bottom: 1.15rem;
-    }
-
-    .hero-title span {
-      color: var(--green-mid);
+      color: var(--green-deep);
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
     }
 
     .hero-desc {
-      font-size: 1.04rem;
+      font-size: 1.03rem;
       color: var(--text-muted);
-      margin-bottom: 1.5rem;
-      max-width: 56ch;
+      margin-bottom: 20px;
+      word-break: keep-all;
     }
 
-    .hero-meta-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.85rem;
-      list-style: none;
-    }
-
-    .hero-meta-list li {
+    .hero-meta-box {
       background-color: var(--cream-surface);
-      border: 1px solid var(--cream-border);
-      border-radius: var(--radius-sm);
-      padding: 0.42rem 0.8rem;
-      font-size: 0.87rem;
-      color: var(--text-main);
+      border: 1px solid var(--green-border);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 16px;
+      font-size: 0.9rem;
     }
 
-    .hero-meta-list strong {
+    .hero-meta-item strong {
       color: var(--green-deep);
+      display: block;
+      font-size: 0.78rem;
+      margin-bottom: 2px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.85rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.4rem;
-      padding: 0.82rem 1.45rem;
-      border-radius: var(--radius-sm);
-      font-size: 0.96rem;
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-      border: 1.5px solid transparent;
+      gap: 12px;
+      margin-bottom: 16px;
     }
 
     .btn-primary {
       background-color: var(--green-deep);
       color: var(--cream-bg);
-      border-color: var(--green-deep);
+      border: 1px solid var(--green-deep);
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease, transform 0.15s ease;
     }
 
-    .btn-primary:hover,
-    .btn-primary:focus {
-      background-color: var(--green-mid);
-      border-color: var(--green-mid);
+    .btn-primary:hover {
+      background-color: var(--green-primary);
     }
 
     .btn-secondary {
-      background-color: var(--cream-surface);
+      background-color: var(--cream-card);
       color: var(--green-deep);
-      border-color: var(--green-deep);
-    }
-
-    .btn-secondary:hover,
-    .btn-secondary:focus {
-      background-color: var(--green-tint);
-    }
-
-    /* 소개 영역 우측 데이터 작업실 일러스트 */
-    .hero-visual {
-      min-width: 0;
-      background-color: var(--cream-surface);
-      border: 1px solid var(--cream-border);
-      border-radius: var(--radius-lg);
-      padding: 1.15rem 1.25rem 1.25rem;
-      box-shadow: var(--shadow-md);
-      overflow: hidden;
-    }
-
-    .visual-toolbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.65rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .visual-status {
-      font-size: 0.79rem;
+      border: 1px solid var(--green-deep);
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
       font-weight: 700;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--green-soft);
+    }
+
+    .hero-disclaimer {
+      font-size: 0.82rem;
       color: var(--text-muted);
     }
 
-    .btn-motion-toggle {
+    /* 작업실 일러스트 & 모션 컨테이너 */
+    .studio-column {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .motion-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background-color: var(--cream-card);
+      border: 1px solid var(--green-border);
+      border-radius: var(--radius-sm);
+      padding: 8px 14px;
+      font-size: 0.84rem;
+    }
+
+    .motion-status {
       display: inline-flex;
       align-items: center;
-      gap: 0.35rem;
-      background-color: var(--cream-bg);
+      gap: 7px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--green-mid);
+    }
+
+    .motion-status.is-paused .status-dot {
+      background-color: var(--accent-amber);
+    }
+
+    .motion-btn {
+      background-color: var(--green-soft);
       color: var(--green-deep);
-      border: 1px solid var(--cream-border);
-      border-radius: 999px;
-      padding: 0.34rem 0.82rem;
-      font-size: 0.8rem;
+      border: 1px solid var(--green-border);
+      border-radius: 7px;
+      padding: 5px 12px;
+      font-size: 0.82rem;
       font-weight: 700;
-      cursor: pointer;
-      flex-shrink: 0;
+      transition: background-color 0.2s ease;
     }
 
-    .btn-motion-toggle:hover,
-    .btn-motion-toggle:focus {
-      background-color: var(--green-tint);
-      border-color: var(--green-mid);
-    }
-
-    .btn-motion-toggle[aria-pressed="true"] {
-      background-color: var(--green-deep);
-      color: var(--cream-bg);
-      border-color: var(--green-deep);
+    .motion-btn:hover {
+      background-color: #cbe0d0;
     }
 
     .scene-stage {
       position: relative;
       width: 100%;
-      background-color: #F6F1E5;
-      border: 1px solid #E5DEC9;
-      border-radius: var(--radius-md);
-      padding: 1.45rem 0.8rem 0.85rem;
+      max-width: 100%;
+      background: linear-gradient(160deg, #F5EFE2 0%, #E7EFE8 100%);
+      border: 1px solid var(--green-border);
+      border-radius: var(--radius-lg);
+      padding: 26px 18px 18px;
+      box-shadow: var(--shadow-md);
       overflow: hidden;
+      perspective: 900px;
     }
 
     .scene-motion {
-      display: flex;
-      align-items: center;
-      justify-content: center;
       width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
       will-change: transform;
-      transform-origin: center center;
-      transform: perspective(900px) translate3d(0px, 0px, 0) rotateX(0deg) rotateY(0deg);
+      transform-style: preserve-3d;
+      transform: translate3d(0px, 0px, 0px) rotateX(0deg) rotateY(0deg);
     }
 
     .scene-motion svg {
       display: block;
       width: 100%;
-      max-width: 480px;
       height: auto;
+      overflow: visible;
     }
 
-    @media (prefers-reduced-motion: reduce) {
-      .scene-motion {
-        transform: none !important;
-      }
-    }
-
-    .scene-caption {
-      margin-top: 0.95rem;
-      padding-top: 0.85rem;
-      border-top: 1px dashed var(--cream-border);
-    }
-
-    .scene-caption-title {
-      font-size: 0.9rem;
-      font-weight: 800;
-      color: var(--green-deep);
-      margin-bottom: 0.28rem;
-    }
-
-    .scene-caption-text {
-      font-size: 0.85rem;
+    .illustration-caption {
+      background-color: var(--cream-card);
+      border: 1px solid var(--green-border);
+      border-radius: var(--radius-md);
+      padding: 13px 16px;
+      font-size: 0.86rem;
       color: var(--text-muted);
-      line-height: 1.55;
+      word-break: keep-all;
+    }
+
+    .illustration-caption strong {
+      color: var(--green-deep);
     }
 
     /* 공통 섹션 스타일 */
     .section {
-      padding: 4rem 0;
-      border-bottom: 1px solid var(--cream-border);
+      padding: 68px 0;
+      border-bottom: 1px solid var(--green-border);
     }
 
     .section-header {
-      margin-bottom: 2.1rem;
+      margin-bottom: 34px;
     }
 
     .section-kicker {
-      display: inline-block;
       font-size: 0.82rem;
       font-weight: 800;
       letter-spacing: 0.04em;
       color: var(--green-mid);
-      margin-bottom: 0.35rem;
+      margin-bottom: 6px;
+      text-transform: uppercase;
     }
 
     .section-title {
       font-size: 1.75rem;
       font-weight: 800;
       color: var(--green-deep);
-      letter-spacing: -0.02em;
-      margin-bottom: 0.45rem;
+      margin-bottom: 8px;
     }
 
     .section-subtitle {
-      font-size: 0.98rem;
       color: var(--text-muted);
+      font-size: 0.96rem;
     }
 
-    /* 프로젝트 카드 그리드 */
-    .project-grid {
+    /* 프로젝트 카드 */
+    .projects-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.4rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
     }
 
     .project-card {
+      background-color: var(--cream-card);
+      border: 1px solid var(--green-border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      background-color: var(--cream-surface);
-      border: 1px solid var(--cream-border);
-      border-radius: var(--radius-lg);
-      padding: 1.55rem;
-      box-shadow: var(--shadow-sm);
+      gap: 18px;
     }
 
     .project-badge {
       display: inline-block;
-      align-self: flex-start;
-      background-color: var(--green-tint);
+      background-color: var(--green-soft);
       color: var(--green-deep);
       font-size: 0.78rem;
       font-weight: 700;
-      padding: 0.25rem 0.65rem;
-      border-radius: 999px;
-      margin-bottom: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
     }
 
     .project-title {
-      font-size: 1.18rem;
+      font-size: 1.15rem;
       font-weight: 800;
       color: var(--green-deep);
-      line-height: 1.38;
-      margin-bottom: 0.65rem;
+      line-height: 1.4;
+      margin-bottom: 10px;
+      word-break: keep-all;
     }
 
     .project-summary {
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       color: var(--text-muted);
-      margin-bottom: 1.1rem;
+      margin-bottom: 14px;
+      word-break: keep-all;
     }
 
     .project-metric {
-      background-color: var(--cream-card);
-      border-radius: var(--radius-sm);
-      padding: 0.65rem 0.85rem;
+      background-color: var(--cream-surface);
+      border-left: 3px solid var(--green-deep);
+      padding: 8px 12px;
       font-size: 0.86rem;
-      color: var(--text-main);
-      margin-bottom: 1.1rem;
-    }
-
-    .project-metric strong {
+      font-weight: 700;
       color: var(--green-deep);
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 14px;
     }
 
-    .project-tags {
+    .tag-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.4rem;
+      gap: 6px;
       list-style: none;
-      margin-bottom: 1.25rem;
     }
 
-    .project-tags li {
+    .tag {
+      background-color: var(--cream-surface);
+      border: 1px solid var(--green-border);
+      color: var(--text-main);
       font-size: 0.78rem;
       font-weight: 600;
-      background-color: var(--cream-bg);
-      border: 1px solid var(--cream-border);
-      color: var(--text-muted);
-      padding: 0.2rem 0.55rem;
-      border-radius: 6px;
+      padding: 3px 9px;
+      border-radius: 999px;
     }
 
-    .btn-detail {
+    .detail-btn {
       width: 100%;
-      padding: 0.72rem 1rem;
       background-color: var(--green-deep);
       color: var(--cream-bg);
-      border: 1px solid var(--green-deep);
+      border: none;
       border-radius: var(--radius-sm);
-      font-size: 0.92rem;
+      padding: 11px 16px;
+      font-size: 0.9rem;
       font-weight: 700;
-      cursor: pointer;
+      transition: background-color 0.2s ease;
     }
 
-    .btn-detail:hover,
-    .btn-detail:focus {
-      background-color: var(--green-mid);
-      border-color: var(--green-mid);
+    .detail-btn:hover {
+      background-color: var(--green-primary);
     }
 
     /* 역량 섹션 */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.4rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
     }
 
     .skill-card {
-      background-color: var(--cream-surface);
-      border: 1px solid var(--cream-border);
-      border-radius: var(--radius-lg);
-      padding: 1.5rem;
+      background-color: var(--cream-card);
+      border: 1px solid var(--green-border);
+      border-radius: var(--radius-md);
+      padding: 22px;
       box-shadow: var(--shadow-sm);
     }
 
-    .skill-card-title {
-      font-size: 1.1rem;
-      font-weight: 800;
+    .skill-card h3 {
+      font-size: 1.08rem;
       color: var(--green-deep);
-      margin-bottom: 0.85rem;
-      padding-bottom: 0.6rem;
-      border-bottom: 2px solid var(--green-tint);
+      margin-bottom: 10px;
     }
 
-    .skill-list {
-      list-style: none;
+    .skill-card p {
+      font-size: 0.91rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      word-break: keep-all;
+    }
+
+    /* 활동 기록 타임라인 */
+    .timeline {
       display: flex;
       flex-direction: column;
-      gap: 0.65rem;
-    }
-
-    .skill-list li {
-      font-size: 0.93rem;
-      color: var(--text-main);
-    }
-
-    .skill-list strong {
-      color: var(--green-mid);
-    }
-
-    /* 활동 기록 섹션 */
-    .timeline-list {
-      display: flex;
-      flex-direction: column;
-      gap: 1.15rem;
+      gap: 18px;
     }
 
     .timeline-item {
-      background-color: var(--cream-surface);
-      border: 1px solid var(--cream-border);
+      background-color: var(--cream-card);
+      border: 1px solid var(--green-border);
       border-left: 5px solid var(--green-deep);
       border-radius: var(--radius-md);
-      padding: 1.35rem 1.5rem;
+      padding: 20px 24px;
       box-shadow: var(--shadow-sm);
     }
 
@@ -551,9 +529,9 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: baseline;
-      gap: 0.5rem;
-      margin-bottom: 0.45rem;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
     }
 
     .timeline-role {
@@ -566,119 +544,105 @@
       font-size: 0.84rem;
       font-weight: 700;
       color: var(--green-mid);
-      background-color: var(--green-tint);
-      padding: 0.2rem 0.6rem;
+      background-color: var(--green-soft);
+      padding: 3px 10px;
       border-radius: 999px;
     }
 
     .timeline-desc {
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       color: var(--text-muted);
+      word-break: keep-all;
     }
 
     /* 연락처 섹션 */
+    .contact-section {
+      padding: 68px 0 76px;
+    }
+
     .contact-box {
       background-color: var(--green-deep);
       color: var(--cream-bg);
       border-radius: var(--radius-lg);
-      padding: 2.35rem;
+      padding: 36px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 1.5rem;
+      gap: 24px;
+      box-shadow: var(--shadow-md);
     }
 
-    .contact-info h2 {
-      font-size: 1.55rem;
-      font-weight: 800;
-      margin-bottom: 0.45rem;
-      color: #FFFDF9;
+    .contact-box h2 {
+      font-size: 1.6rem;
+      margin-bottom: 8px;
     }
 
-    .contact-info p {
-      font-size: 0.96rem;
-      color: #D8E8DE;
-      max-width: 52ch;
+    .contact-box p {
+      color: #DCE8DF;
+      font-size: 0.95rem;
+      max-width: 560px;
+      word-break: keep-all;
     }
 
-    .contact-action {
+    .contact-actions {
       display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.65rem;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
     }
 
     .email-pill {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.75rem;
-      background-color: rgba(255, 253, 249, 0.12);
-      border: 1px solid rgba(255, 253, 249, 0.28);
-      padding: 0.65rem 0.85rem 0.65rem 1.1rem;
-      border-radius: var(--radius-md);
-    }
-
-    .email-text {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 1.02rem;
+      background-color: rgba(250, 247, 240, 0.12);
+      border: 1px solid rgba(250, 247, 240, 0.35);
+      color: var(--cream-bg);
+      padding: 11px 18px;
+      border-radius: var(--radius-sm);
       font-weight: 700;
-      color: #FFFDF9;
+      font-size: 0.96rem;
     }
 
-    .btn-copy {
+    .copy-btn {
       background-color: var(--cream-bg);
       color: var(--green-deep);
       border: none;
+      padding: 12px 18px;
       border-radius: var(--radius-sm);
-      padding: 0.52rem 0.95rem;
-      font-size: 0.88rem;
       font-weight: 800;
-      cursor: pointer;
+      font-size: 0.92rem;
     }
 
-    .btn-copy:hover,
-    .btn-copy:focus {
-      background-color: #D8F3DC;
+    .copy-btn:hover {
+      background-color: var(--cream-surface);
     }
 
     .copy-feedback {
-      font-size: 0.86rem;
-      color: #B7E4C7;
+      width: 100%;
+      font-size: 0.85rem;
+      color: #CBE7D3;
       min-height: 1.3em;
     }
 
     /* 푸터 */
     .site-footer {
-      background-color: var(--cream-card);
-      padding: 2rem 0 2.5rem;
+      background-color: var(--cream-surface);
+      border-top: 1px solid var(--green-border);
+      padding: 26px 0;
+      text-align: center;
+      font-size: 0.85rem;
       color: var(--text-muted);
-      font-size: 0.86rem;
     }
 
-    .footer-inner {
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-    }
-
-    .footer-disclaimer {
-      color: var(--green-deep);
-      font-weight: 700;
-    }
-
-    /* 상세 보기 모달 */
+    /* 프로젝트 상세 보기 모달 */
     .modal-backdrop {
-      display: none;
       position: fixed;
       inset: 0;
       z-index: 60;
-      background-color: rgba(18, 36, 26, 0.62);
-      padding: 1.25rem;
-      overflow-y: auto;
+      background-color: rgba(16, 38, 27, 0.62);
+      display: none;
       align-items: center;
       justify-content: center;
+      padding: 20px;
     }
 
     .modal-backdrop.is-open {
@@ -686,127 +650,79 @@
     }
 
     .modal-dialog {
-      width: 100%;
-      max-width: 660px;
-      background-color: var(--cream-surface);
-      border: 1px solid var(--cream-border);
+      background-color: var(--cream-card);
+      border: 1px solid var(--green-border);
       border-radius: var(--radius-lg);
-      padding: 1.85rem;
-      box-shadow: 0 20px 48px rgba(15, 35, 24, 0.25);
-      margin: auto;
+      max-width: 640px;
+      width: 100%;
+      max-height: 86vh;
+      overflow-y: auto;
+      padding: 28px;
+      box-shadow: 0 24px 48px rgba(16, 38, 27, 0.25);
     }
 
     .modal-header {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 1rem;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid var(--cream-border);
-      margin-bottom: 1.25rem;
-    }
-
-    .modal-badge {
-      display: inline-block;
-      background-color: var(--green-tint);
-      color: var(--green-deep);
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 0.24rem 0.65rem;
-      border-radius: 999px;
-      margin-bottom: 0.5rem;
+      gap: 16px;
+      border-bottom: 1px solid var(--green-border);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
     }
 
     .modal-title {
-      font-size: 1.38rem;
+      font-size: 1.32rem;
       font-weight: 800;
       color: var(--green-deep);
       line-height: 1.35;
     }
 
-    .modal-close-icon {
-      background-color: var(--cream-card);
-      border: 1px solid var(--cream-border);
+    .modal-close {
+      background: var(--cream-surface);
+      border: 1px solid var(--green-border);
       color: var(--green-deep);
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      font-size: 1.2rem;
-      font-weight: 700;
-      cursor: pointer;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      font-size: 1.05rem;
+      font-weight: 800;
       flex-shrink: 0;
     }
 
-    .modal-body {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      font-size: 0.95rem;
+    .modal-block {
+      margin-bottom: 16px;
     }
 
     .modal-block h4 {
       font-size: 0.92rem;
-      font-weight: 800;
       color: var(--green-deep);
-      margin-bottom: 0.28rem;
+      margin-bottom: 5px;
     }
 
     .modal-block p {
-      color: var(--text-main);
-      line-height: 1.6;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      word-break: keep-all;
     }
 
-    .modal-tech-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      list-style: none;
-      margin-top: 0.35rem;
-    }
-
-    .modal-tech-list li {
-      background-color: var(--cream-card);
-      border: 1px solid var(--cream-border);
-      color: var(--green-deep);
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 0.24rem 0.62rem;
-      border-radius: 6px;
-    }
-
-    .modal-highlight {
-      background-color: var(--green-tint);
-      border: 1px solid #C3D8CA;
-      border-radius: var(--radius-md);
-      padding: 0.95rem 1.05rem;
-    }
-
-    .modal-footer {
-      margin-top: 1.5rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--cream-border);
-      display: flex;
-      justify-content: flex-end;
-    }
-
-    /* 태블릿 및 모바일 반응형 */
+    /* 반응형 (태블릿 및 모바일) */
     @media (max-width: 920px) {
       .hero-grid {
         grid-template-columns: 1fr;
-        gap: 2rem;
+        gap: 30px;
       }
 
-      /* 모바일·태블릿에서 소개 글과 버튼 아래에 그림 배치 */
-      .hero-content {
+      /* 모바일에서는 작업실 일러스트를 글 아래에 배치 */
+      .hero-copy {
         order: 1;
       }
 
-      .hero-visual {
+      .studio-column {
         order: 2;
       }
 
-      .project-grid,
-      .skills-grid {
+      .projects-grid {
         grid-template-columns: 1fr;
       }
     }
@@ -815,95 +731,84 @@
       .menu-toggle {
         display: inline-flex;
         align-items: center;
-        justify-content: center;
-      }
-
-      .header-inner {
-        flex-wrap: wrap;
-        padding-top: 0.7rem;
-        padding-bottom: 0.7rem;
+        gap: 6px;
       }
 
       .nav-list {
         display: none;
-        width: 100%;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background-color: var(--cream-card);
+        border-bottom: 1px solid var(--green-border);
         flex-direction: column;
         align-items: stretch;
-        gap: 0.25rem;
-        padding-top: 0.75rem;
-        margin-top: 0.5rem;
-        border-top: 1px solid var(--cream-border);
+        gap: 0;
+        padding: 10px 22px 16px;
+        box-shadow: var(--shadow-md);
       }
 
       .nav-list.is-open {
         display: flex;
       }
 
-      .nav-list a {
+      .nav-link {
         display: block;
-        padding: 0.6rem 0.5rem;
-        border-radius: var(--radius-sm);
-      }
-
-      .nav-list a:hover,
-      .nav-list a:focus {
-        background-color: var(--green-tint);
-        text-decoration: none;
+        padding: 11px 4px;
+        border-bottom: 1px solid var(--cream-surface);
       }
 
       .hero-section {
-        padding: 2.6rem 0 2.8rem;
+        padding: 36px 0 48px;
       }
 
-      .hero-title {
-        font-size: 1.85rem;
+      .hero-meta-box {
+        grid-template-columns: 1fr;
       }
 
-      .hero-actions {
-        flex-direction: column;
-      }
-
-      .hero-actions .btn {
-        width: 100%;
-      }
-
-      .section {
-        padding: 3rem 0;
+      .skills-grid {
+        grid-template-columns: 1fr;
       }
 
       .contact-box {
-        padding: 1.65rem;
+        padding: 26px 22px;
       }
     }
   </style>
 </head>
 <body>
-
-  <!-- 가상 이력 고지 배너 -->
-  <div class="fictional-notice" role="note">
-    <strong>[가상 포트폴리오 안내]</strong> 본 페이지의 인물(윤서하), 학교(솔담대학교), 기업(모아빛에너지·여울데이터랩), 대회(별숲 데이터 챌린지) 및 모든 이력은 예시를 위해 구성된 가상 정보입니다.
+  <!-- 가상 포트폴리오 안내 배너 -->
+  <div class="fictional-banner" role="note">
+    <span>가상 포트폴리오 안내</span>
+    본 페이지의 인물(윤서하), 소속 학교, 인턴·수상 이력 및 모든 프로젝트 수치는 포트폴리오 예시를 위해 창작된 가상 정보입니다.
   </div>
 
   <!-- 상단 헤더 -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#about" class="brand">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>윤서하 포트폴리오</span>
-        <span class="brand-tag">가상 예시</span>
+      <a href="#about" class="brand" aria-label="윤서하 포트폴리오 홈">
+        <span class="brand-mark" aria-hidden="true">서하</span>
+        <span>윤서하 · Data Portfolio</span>
       </a>
 
-      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav">
-        메뉴 열기
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        메뉴 ☰
       </button>
 
       <nav aria-label="주요 메뉴">
         <ul class="nav-list" id="primaryNav">
-          <li><a href="#about">소개</a></li>
-          <li><a href="#projects">프로젝트</a></li>
-          <li><a href="#skills">역량</a></li>
-          <li><a href="#activities">활동 기록</a></li>
-          <li><a href="#contact">연락처</a></li>
+          <li><a href="#about" class="nav-link active">소개</a></li>
+          <li><a href="#projects" class="nav-link">프로젝트</a></li>
+          <li><a href="#skills" class="nav-link">역량</a></li>
+          <li><a href="#activities" class="nav-link">활동 기록</a></li>
+          <li><a href="#contact" class="nav-link">연락처</a></li>
         </ul>
       </nav>
     </div>
@@ -913,384 +818,341 @@
     <!-- 소개 영역 -->
     <section id="about" class="hero-section">
       <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="hero-badge">솔담대학교 경영정보학과 · 모아빛에너지 지원 포트폴리오</div>
+        <!-- 좌측 소개 텍스트 -->
+        <div class="hero-copy">
+          <div class="eyebrow">솔담대학교 경영정보학과 · 모아빛에너지 데이터 분석 직무 지원</div>
           <h1 class="hero-title">
-            데이터의 작은 신호에서<br />
-            <span>지속 가능한 에너지 해답</span>을<br />
-            설계하는 윤서하입니다.
+            데이터의 흐름 속에서<br />
+            지속 가능한 에너지의 해답을 찾는<br />
+            윤서하입니다.
           </h1>
           <p class="hero-desc">
-            솔담대학교 경영정보학과에서 데이터 분석과 비즈니스 프로세스 설계를 전공하고 있습니다.
-            <strong>여울데이터랩</strong> 인턴십에서 실무 데이터 파이프라인을 다루고,
-            <strong>별숲 데이터 챌린지</strong>에서 전력 부하 패턴을 분석하며 현장의 문제를 숫자로 풀어내는 힘을 길렀습니다.
-            이제 <strong>모아빛에너지</strong>에서 재생에너지 발전 예측과 운영 효율화를 이끄는 분석가로 기여하고자 합니다.
+            경영정보학(MIS)의 비즈니스 문제 해결 시각과 데이터 분석 역량을 결합해,
+            복잡한 전력·기상·운영 데이터를 의사결정 가능한 인사이트로 바꿉니다.
+            <strong>여울데이터랩</strong> 인턴십과 <strong>별숲 데이터 챌린지</strong> 경험을 바탕으로
+            <strong>모아빛에너지</strong>의 분산에너지 예측 및 고객 데이터 고도화에 기여하고자 합니다.
           </p>
 
-          <ul class="hero-meta-list">
-            <li><strong>전공</strong> 솔담대학교 경영정보학과</li>
-            <li><strong>목표 기업</strong> 모아빛에너지</li>
-            <li><strong>인턴십</strong> 여울데이터랩</li>
-            <li><strong>수상</strong> 별숲 데이터 챌린지</li>
-          </ul>
+          <div class="hero-meta-box" aria-label="지원자 핵심 요약">
+            <div class="hero-meta-item">
+              <strong>전공 및 소속</strong>
+              솔담대학교 경영정보학과 (4학년)
+            </div>
+            <div class="hero-meta-item">
+              <strong>지원 기업 · 희망 직무</strong>
+              모아빛에너지 · 에너지 데이터 분석
+            </div>
+            <div class="hero-meta-item">
+              <strong>인턴 경험</strong>
+              여울데이터랩 데이터 분석 인턴
+            </div>
+            <div class="hero-meta-item">
+              <strong>수상 및 대회</strong>
+              별숲 데이터 챌린지 본선 우수상
+            </div>
+          </div>
 
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">주요 프로젝트 3개 보기</a>
-            <a href="#contact" class="btn btn-secondary">연락처 및 이메일 복사</a>
+            <a href="#projects" class="btn-primary">대표 프로젝트 3선 보기</a>
+            <a href="#contact" class="btn-secondary">연락처 확인하기</a>
           </div>
+
+          <p class="hero-disclaimer">
+            ※ 모든 학력, 기업명, 대회명, 프로젝트 수치는 시연용 가상 설정입니다.
+          </p>
         </div>
 
-        <!-- 귀여운 데이터 작업실 일러스트 영역 -->
-        <aside class="hero-visual" aria-label="윤서하의 데이터 작업실 일러스트">
-          <div class="visual-toolbar">
-            <span class="visual-status" id="motionStatusText" aria-live="polite">작업실 모션 실행 중</span>
-            <button type="button" class="btn-motion-toggle" id="motionToggleBtn" aria-pressed="false">
+        <!-- 우측(모바일 하단) 데이터 작업실 일러스트 -->
+        <div class="studio-column">
+          <div class="motion-toolbar">
+            <span class="motion-status" id="motionStatus">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="motionStatusText">작업실 모션 실행 중</span>
+            </span>
+            <button
+              type="button"
+              class="motion-btn"
+              id="motionToggleBtn"
+              aria-pressed="false"
+            >
               움직임 멈춤
             </button>
           </div>
 
           <div class="scene-stage">
             <div class="scene-motion" id="sceneMotion">
-              <svg viewBox="0 0 560 440" role="img" aria-labelledby="workspaceSvgTitle workspaceSvgDesc" xmlns="http://www.w3.org/2000/svg">
-                <title id="workspaceSvgTitle">윤서하의 귀여운 데이터 작업실</title>
-                <desc id="workspaceSvgDesc">듀얼 모니터, 둥근 캐릭터, 나무 책상, 화분 식물, 따뜻한 머그컵이 놓인 입체감 있는 인라인 SVG 일러스트입니다.</desc>
+              <!-- 인라인 SVG 귀여운 데이터 작업실 일러스트 -->
+              <svg
+                viewBox="0 0 460 360"
+                role="img"
+                aria-labelledby="studioSvgTitle studioSvgDesc"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <title id="studioSvgTitle">윤서하의 귀여운 데이터 작업실 일러스트</title>
+                <desc id="studioSvgDesc">
+                  나무 책상 위에 듀얼 모니터, 둥근 캐릭터, 초록 식물 화분, 머그컵이 놓여 있는 입체감 있는 작업실 그림입니다.
+                </desc>
 
                 <defs>
-                  <!-- 배경 및 빛 그라데이션 -->
-                  <radialGradient id="wallGlow" cx="50%" cy="42%" r="48%">
-                    <stop offset="0%" stop-color="#FFFDF8" />
-                    <stop offset="65%" stop-color="#EFE9D8" />
-                    <stop offset="100%" stop-color="#E2EAD9" />
+                  <!-- 입체 그림자 필터 -->
+                  <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+                    <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#163A28" flood-opacity="0.16" />
+                  </filter>
+                  <filter id="itemShadow" x="-20%" y="-20%" width="140%" height="145%">
+                    <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#163A28" flood-opacity="0.14" />
+                  </filter>
+
+                  <!-- 배경 원형 그라데이션 -->
+                  <radialGradient id="roomGlow" cx="50%" cy="42%" r="52%">
+                    <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95" />
+                    <stop offset="100%" stop-color="#DCE8DF" stop-opacity="0.45" />
                   </radialGradient>
 
-                  <radialGradient id="screenAmbient" cx="50%" cy="45%" r="42%">
-                    <stop offset="0%" stop-color="#B7E4C7" stop-opacity="0.45" />
-                    <stop offset="100%" stop-color="#B7E4C7" stop-opacity="0" />
-                  </radialGradient>
+                  <!-- 모니터 화면 그라데이션 -->
+                  <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#1A422E" />
+                    <stop offset="100%" stop-color="#10291D" />
+                  </linearGradient>
 
-                  <!-- 나무 책상 그라데이션 -->
+                  <!-- 나무 책상 상판 그라데이션 -->
                   <linearGradient id="deskTopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#E2B483" />
-                    <stop offset="55%" stop-color="#CE9862" />
-                    <stop offset="100%" stop-color="#BA824D" />
+                    <stop offset="0%" stop-color="#DFAC78" />
+                    <stop offset="100%" stop-color="#C68B53" />
                   </linearGradient>
 
-                  <linearGradient id="deskFrontGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#A8703C" />
-                    <stop offset="100%" stop-color="#8A572A" />
+                  <!-- 나무 책상 앞면 두께 그라데이션 -->
+                  <linearGradient id="deskEdgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#A86E3B" />
+                    <stop offset="50%" stop-color="#B97D47" />
+                    <stop offset="100%" stop-color="#9A6232" />
                   </linearGradient>
 
-                  <linearGradient id="deskLegGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#9E6735" />
-                    <stop offset="50%" stop-color="#B67D48" />
-                    <stop offset="100%" stop-color="#885426" />
+                  <!-- 둥근 캐릭터 스웨터 & 피부 그라데이션 -->
+                  <linearGradient id="sweaterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#2B694A" />
+                    <stop offset="100%" stop-color="#183F2C" />
                   </linearGradient>
-
-                  <!-- 캐릭터 피부 & 의상 그라데이션 -->
-                  <radialGradient id="skinGrad" cx="42%" cy="35%" r="62%">
-                    <stop offset="0%" stop-color="#FFF0E1" />
-                    <stop offset="65%" stop-color="#FAD9BE" />
-                    <stop offset="100%" stop-color="#EBC09E" />
+                  <radialGradient id="faceGrad" cx="42%" cy="35%" r="65%">
+                    <stop offset="0%" stop-color="#FFF4E6" />
+                    <stop offset="100%" stop-color="#F2D7BD" />
                   </radialGradient>
 
-                  <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#2D6A4F" />
-                    <stop offset="100%" stop-color="#1B4332" />
+                  <!-- 화분 & 잎 그라데이션 -->
+                  <linearGradient id="potGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E59A68" />
+                    <stop offset="100%" stop-color="#BD6F40" />
                   </linearGradient>
-
-                  <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#35473D" />
-                    <stop offset="100%" stop-color="#1C2922" />
-                  </linearGradient>
-
-                  <!-- 모니터 베젤 & 스탠드 -->
-                  <linearGradient id="bezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#273D32" />
-                    <stop offset="100%" stop-color="#14241C" />
-                  </linearGradient>
-
-                  <linearGradient id="standGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#9BA8A0" />
-                    <stop offset="50%" stop-color="#CFD8D2" />
-                    <stop offset="100%" stop-color="#85948B" />
-                  </linearGradient>
-
-                  <linearGradient id="chartAreaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                    <stop offset="0%" stop-color="#52B788" stop-opacity="0.45" />
-                    <stop offset="100%" stop-color="#52B788" stop-opacity="0.04" />
-                  </linearGradient>
-
-                  <!-- 화분 & 식물 그라데이션 -->
-                  <linearGradient id="potGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#D98A63" />
-                    <stop offset="45%" stop-color="#C8754E" />
-                    <stop offset="100%" stop-color="#9F5534" />
-                  </linearGradient>
-
-                  <linearGradient id="leafDark" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#40916C" />
-                    <stop offset="100%" stop-color="#1B4332" />
-                  </linearGradient>
-
-                  <linearGradient id="leafBright" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#74C69D" />
-                    <stop offset="100%" stop-color="#2D6A4F" />
+                  <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#48936C" />
+                    <stop offset="100%" stop-color="#1F5439" />
                   </linearGradient>
 
                   <!-- 머그컵 그라데이션 -->
                   <linearGradient id="mugGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="#FFFDF8" />
-                    <stop offset="65%" stop-color="#F2EAD9" />
-                    <stop offset="100%" stop-color="#DDD2BC" />
+                    <stop offset="100%" stop-color="#E6DEC8" />
                   </linearGradient>
-
-                  <!-- 입체 그림자 필터 -->
-                  <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
-                    <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#1B4332" flood-opacity="0.16" />
-                  </filter>
-
-                  <filter id="itemShadow" x="-20%" y="-20%" width="140%" height="145%">
-                    <feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#5C3A1B" flood-opacity="0.22" />
-                  </filter>
                 </defs>
 
-                <!-- 부드러운 원형 작업실 배경 -->
-                <rect x="16" y="14" width="528" height="412" rx="26" fill="url(#wallGlow)" />
-                <circle cx="280" cy="205" r="175" fill="url(#screenAmbient)" />
+                <!-- 은은한 작업실 배경 원 -->
+                <circle cx="230" cy="175" r="145" fill="url(#roomGlow)" />
+                <circle cx="88" cy="76" r="10" fill="#C4D6C9" opacity="0.6" />
+                <circle cx="384" cy="68" r="14" fill="#E3C39D" opacity="0.55" />
+                <rect x="64" y="102" width="38" height="8" rx="4" fill="#C4D6C9" opacity="0.55" />
 
-                <!-- 벽면 선반 장식 (입체 소품) -->
-                <g opacity="0.88">
-                  <rect x="64" y="64" width="110" height="8" rx="4" fill="#C99663" />
-                  <rect x="76" y="34" width="14" height="30" rx="3" fill="#2D6A4F" />
-                  <rect x="93" y="40" width="12" height="24" rx="3" fill="#D98A63" />
-                  <rect x="108" y="36" width="15" height="28" rx="3" fill="#1B4332" />
-                  <circle cx="148" cy="50" r="13" fill="#FFFDF8" stroke="#DFD6C3" stroke-width="2" />
-                  <path d="M148 50 L148 42 M148 50 L154 52" stroke="#1B4332" stroke-width="2" stroke-linecap="round" />
+                <!-- 왼쪽 모니터 (에너지 발전량 차트) -->
+                <g filter="url(#itemShadow)">
+                  <!-- 스탠드 기둥 & 받침 -->
+                  <rect x="131" y="196" width="14" height="34" rx="4" fill="#8EA396" />
+                  <ellipse cx="138" cy="231" rx="28" ry="6" fill="#6F8678" />
+                  <!-- 베젤 -->
+                  <rect x="64" y="96" width="148" height="104" rx="14" fill="#23372D" />
+                  <rect x="72" y="104" width="132" height="86" rx="9" fill="url(#screenGrad)" />
+                  <!-- 화면 상단 도트 -->
+                  <circle cx="84" cy="114" r="3" fill="#E69A68" />
+                  <circle cx="94" cy="114" r="3" fill="#F2D08A" />
+                  <circle cx="104" cy="114" r="3" fill="#77C39A" />
+                  <!-- 막대 그래프 & 추세선 -->
+                  <rect x="86" y="154" width="14" height="24" rx="3" fill="#4E9E75" />
+                  <rect x="107" y="142" width="14" height="36" rx="3" fill="#74C49B" />
+                  <rect x="128" y="132" width="14" height="46" rx="3" fill="#A9E0C1" />
+                  <rect x="149" y="122" width="14" height="56" rx="3" fill="#F3C97B" />
+                  <path d="M92 148 L114 136 L135 127 L156 116 L184 114" fill="none" stroke="#FAF7F0" stroke-width="2.6" stroke-linecap="round" />
+                  <circle cx="184" cy="114" r="4" fill="#F3C97B" />
                 </g>
 
-                <!-- 벽면 미니 차트 보드 -->
-                <g opacity="0.85">
-                  <rect x="394" y="42" width="96" height="62" rx="10" fill="#FFFDF8" stroke="#DCD3C0" stroke-width="2" />
-                  <circle cx="416" cy="73" r="15" fill="none" stroke="#D8E8DE" stroke-width="6" />
-                  <path d="M416 58 A15 15 0 1 1 403 80" fill="none" stroke="#2D6A4F" stroke-width="6" stroke-linecap="round" />
-                  <rect x="440" y="60" width="36" height="6" rx="3" fill="#1B4332" />
-                  <rect x="440" y="72" width="28" height="5" rx="2.5" fill="#74C69D" />
-                  <rect x="440" y="83" width="32" height="5" rx="2.5" fill="#DFD6C3" />
+                <!-- 오른쪽 모니터 (데이터 파이프라인 & 지표) -->
+                <g filter="url(#itemShadow)">
+                  <rect x="313" y="196" width="14" height="34" rx="4" fill="#8EA396" />
+                  <ellipse cx="320" cy="231" rx="28" ry="6" fill="#6F8678" />
+                  <rect x="246" y="96" width="148" height="104" rx="14" fill="#23372D" />
+                  <rect x="254" y="104" width="132" height="86" rx="9" fill="url(#screenGrad)" />
+                  <!-- 데이터 블록 카드 -->
+                  <rect x="266" y="116" width="48" height="24" rx="5" fill="#2D6A4F" />
+                  <rect x="272" y="123" width="26" height="4" rx="2" fill="#FAF7F0" />
+                  <rect x="272" y="131" width="34" height="3" rx="1.5" fill="#A9E0C1" />
+
+                  <rect x="326" y="116" width="48" height="24" rx="5" fill="#2D6A4F" />
+                  <circle cx="338" cy="128" r="6" fill="#F3C97B" />
+                  <rect x="349" y="125" width="18" height="5" rx="2.5" fill="#FAF7F0" />
+
+                  <rect x="266" y="148" width="108" height="30" rx="6" fill="#163A28" stroke="#4E9E75" stroke-width="1.5" />
+                  <rect x="276" y="157" width="52" height="4" rx="2" fill="#A9E0C1" />
+                  <rect x="276" y="166" width="84" height="4" rx="2" fill="#74C49B" />
                 </g>
 
-                <!-- 바닥 접지 그림자 -->
-                <ellipse cx="280" cy="404" rx="224" ry="14" fill="#1B4332" opacity="0.12" />
+                <!-- 중앙 둥근 캐릭터 -->
+                <g filter="url(#itemShadow)">
+                  <!-- 몸통 (짙은 초록 스웨터) -->
+                  <path d="M184 234 C184 198, 276 198, 276 234 Z" fill="url(#sweaterGrad)" />
+                  <path d="M214 205 L230 220 L246 205" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
 
-                <!-- 나무 책상 다리 -->
-                <rect x="86" y="314" width="22" height="88" rx="7" fill="url(#deskLegGrad)" />
-                <rect x="452" y="314" width="22" height="88" rx="7" fill="url(#deskLegGrad)" />
-                <rect x="104" y="332" width="352" height="12" rx="4" fill="#8C582B" opacity="0.7" />
+                  <!-- 둥근 머리 -->
+                  <circle cx="230" cy="166" r="38" fill="url(#faceGrad)" />
 
-                <!-- 둥근 캐릭터 -->
+                  <!-- 단정한 짙은 갈색 둥근 헤어 -->
+                  <path
+                    d="M192 162 C192 134, 212 122, 232 122 C253 122, 269 136, 268 162 C263 148, 250 142, 234 142 C216 142, 202 149, 192 162 Z"
+                    fill="#2D2926"
+                  />
+                  <!-- 귀여운 옆머리 포인트 -->
+                  <circle cx="256" cy="133" r="9" fill="#2D2926" />
+
+                  <!-- 둥근 안경 -->
+                  <circle cx="217" cy="168" r="10.5" fill="rgba(255,255,255,0.25)" stroke="#163A28" stroke-width="2.4" />
+                  <circle cx="243" cy="168" r="10.5" fill="rgba(255,255,255,0.25)" stroke="#163A28" stroke-width="2.4" />
+                  <line x1="227.5" y1="168" x2="232.5" y2="168" stroke="#163A28" stroke-width="2.4" />
+
+                  <!-- 눈 & 미소 & 볼터치 -->
+                  <circle cx="217" cy="168" r="2.7" fill="#182920" />
+                  <circle cx="243" cy="168" r="2.7" fill="#182920" />
+                  <ellipse cx="206" cy="177" rx="4.5" ry="2.6" fill="#E89B84" opacity="0.65" />
+                  <ellipse cx="254" cy="177" rx="4.5" ry="2.6" fill="#E89B84" opacity="0.65" />
+                  <path d="M224 181 Q230 186 236 181" fill="none" stroke="#182920" stroke-width="2.3" stroke-linecap="round" />
+
+                  <!-- 책상 위 귀여운 둥근 손 -->
+                  <ellipse cx="205" cy="233" rx="10" ry="6.5" fill="#F6DEC6" />
+                  <ellipse cx="255" cy="233" rx="10" ry="6.5" fill="#F6DEC6" />
+                </g>
+
+                <!-- 나무 책상 -->
                 <g filter="url(#softShadow)">
-                  <!-- 의자 등받이 상단 -->
-                  <rect x="234" y="188" width="92" height="86" rx="28" fill="#233D30" />
-                  <rect x="242" y="196" width="76" height="70" rx="22" fill="#2F4F3F" />
-
-                  <!-- 상체 (짙은 초록 스웨터) -->
-                  <path d="M222 298 C222 254, 246 238, 280 238 C314 238, 338 254, 338 298 Z" fill="url(#hoodieGrad)" />
-                  <path d="M262 241 Q280 256 298 241" fill="none" stroke="#D8F3DC" stroke-width="4" stroke-linecap="round" />
-
-                  <!-- 목 -->
-                  <rect x="270" y="224" width="20" height="20" rx="9" fill="#EBC09E" />
-
-                  <!-- 둥근 얼굴 -->
-                  <ellipse cx="280" cy="192" rx="42" ry="40" fill="url(#skinGrad)" />
-
-                  <!-- 귀 -->
-                  <circle cx="237" cy="194" r="8" fill="#F2C7A5" />
-                  <circle cx="323" cy="194" r="8" fill="#F2C7A5" />
-
-                  <!-- 둥근 머리카락 -->
-                  <path d="M236 188 C234 152, 256 140, 280 140 C304 140, 326 152, 324 188 C316 172, 304 166, 288 168 C274 170, 260 164, 248 175 C242 180, 239 184, 236 188 Z" fill="url(#hairGrad)" />
-                  <circle cx="295" cy="141" r="10" fill="#26382F" />
-
-                  <!-- 둥근 안경 & 표정 -->
-                  <circle cx="264" cy="193" r="12" fill="#FFFDF9" fill-opacity="0.35" stroke="#1B4332" stroke-width="2.6" />
-                  <circle cx="296" cy="193" r="12" fill="#FFFDF9" fill-opacity="0.35" stroke="#1B4332" stroke-width="2.6" />
-                  <line x1="276" y1="193" x2="284" y2="193" stroke="#1B4332" stroke-width="2.6" />
-
-                  <!-- 눈 & 볼터치 & 미소 -->
-                  <circle cx="264" cy="193" r="3" fill="#18261E" />
-                  <circle cx="296" cy="193" r="3" fill="#18261E" />
-                  <ellipse cx="253" cy="203" rx="5.5" ry="3.2" fill="#E5988B" opacity="0.55" />
-                  <ellipse cx="307" cy="203" rx="5.5" ry="3.2" fill="#E5988B" opacity="0.55" />
-                  <path d="M273 206 Q280 213 287 206" fill="none" stroke="#6E473B" stroke-width="2.4" stroke-linecap="round" />
+                  <!-- 책상 다리 -->
+                  <rect x="64" y="252" width="16" height="76" rx="6" fill="#9A6232" />
+                  <rect x="380" y="252" width="16" height="76" rx="6" fill="#9A6232" />
+                  <!-- 책상 상판 -->
+                  <rect x="34" y="230" width="392" height="16" rx="8" fill="url(#deskTopGrad)" />
+                  <!-- 책상 앞면 두께 -->
+                  <rect x="38" y="242" width="384" height="14" rx="6" fill="url(#deskEdgeGrad)" />
+                  <!-- 나무결 디테일 -->
+                  <line x1="76" y1="237" x2="148" y2="237" stroke="#B67943" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+                  <line x1="305" y1="237" x2="375" y2="237" stroke="#B67943" stroke-width="2" stroke-linecap="round" opacity="0.6" />
                 </g>
 
-                <!-- 나무 책상 상판 (입체 베벨 + 나뭇결) -->
-                <g filter="url(#softShadow)">
-                  <path d="M56 292 L504 292 L522 308 L38 308 Z" fill="url(#deskTopGrad)" />
-                  <rect x="38" y="308" width="484" height="16" rx="6" fill="url(#deskFrontGrad)" />
-                  <line x1="40" y1="308" x2="520" y2="308" stroke="#F3D2AE" stroke-width="2" />
-                  <path d="M95 299 Q165 296 235 300" fill="none" stroke="#B67D47" stroke-width="1.5" opacity="0.55" />
-                  <path d="M325 301 Q400 297 468 300" fill="none" stroke="#B67D47" stroke-width="1.5" opacity="0.55" />
-                </g>
+                <!-- 책상 위 슬림 키보드 -->
+                <rect x="192" y="227" width="76" height="6" rx="3" fill="#FAF7F0" stroke="#B7C8BD" stroke-width="1" />
 
-                <!-- 듀얼 모니터 (좌측 + 우측) -->
+                <!-- 왼쪽 화분 & 식물 -->
                 <g filter="url(#itemShadow)">
-                  <!-- 좌측 모니터 스탠드 -->
-                  <rect x="176" y="252" width="16" height="44" rx="4" fill="url(#standGrad)" />
-                  <ellipse cx="184" cy="297" rx="30" ry="6" fill="#7D8C83" />
-
-                  <!-- 좌측 모니터 본체 -->
-                  <rect x="108" y="156" width="152" height="102" rx="12" fill="url(#bezelGrad)" />
-                  <rect x="116" y="164" width="136" height="84" rx="7" fill="#FFFDF8" />
-
-                  <!-- 좌측 모니터 화면: 막대 차트 & 에너지 지표 -->
-                  <rect x="124" y="172" width="54" height="12" rx="4" fill="#E7F0EA" />
-                  <circle cx="132" cy="178" r="3" fill="#2D6A4F" />
-                  <rect x="139" y="176" width="32" height="4" rx="2" fill="#1B4332" />
-
-                  <rect x="128" y="216" width="14" height="24" rx="3" fill="#95D5B2" />
-                  <rect x="148" y="202" width="14" height="38" rx="3" fill="#52B788" />
-                  <rect x="168" y="190" width="14" height="50" rx="3" fill="#2D6A4F" />
-                  <rect x="188" y="198" width="14" height="42" rx="3" fill="#E09F3E" />
-                  <rect x="208" y="182" width="14" height="58" rx="3" fill="#1B4332" />
-                  <line x1="124" y1="241" x2="242" y2="241" stroke="#DFD6C3" stroke-width="1.5" />
-
-                  <!-- 우측 모니터 스탠드 -->
-                  <rect x="368" y="252" width="16" height="44" rx="4" fill="url(#standGrad)" />
-                  <ellipse cx="376" cy="297" rx="30" ry="6" fill="#7D8C83" />
-
-                  <!-- 우측 모니터 본체 -->
-                  <rect x="300" y="156" width="152" height="102" rx="12" fill="url(#bezelGrad)" />
-                  <rect x="308" y="164" width="136" height="84" rx="7" fill="#FFFDF8" />
-
-                  <!-- 우측 모니터 화면: 시계열 추세선 -->
-                  <path d="M316 232 L338 214 L360 220 L384 192 L408 198 L434 178 L434 238 L316 238 Z" fill="url(#chartAreaGrad)" />
-                  <path d="M316 232 L338 214 L360 220 L384 192 L408 198 L434 178" fill="none" stroke="#1B4332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-                  <circle cx="384" cy="192" r="4" fill="#E09F3E" stroke="#FFFDF8" stroke-width="1.5" />
-                  <circle cx="434" cy="178" r="4" fill="#2D6A4F" stroke="#FFFDF8" stroke-width="1.5" />
-                  <rect x="316" y="172" width="44" height="8" rx="4" fill="#1B4332" />
-                  <rect x="316" y="184" width="30" height="5" rx="2.5" fill="#74C69D" />
+                  <!-- 식물 잎사귀 -->
+                  <path d="M74 202 C56 186, 54 166, 72 162 C82 174, 80 190, 74 202 Z" fill="url(#leafGrad)" />
+                  <path d="M78 202 C96 184, 102 164, 84 158 C73 170, 74 188, 78 202 Z" fill="url(#leafGrad)" />
+                  <path d="M76 200 C68 178, 72 152, 80 148 C87 156, 84 180, 76 200 Z" fill="#58A87E" />
+                  <!-- 화분 몸체 -->
+                  <path d="M58 200 L94 200 L89 231 L63 231 Z" fill="url(#potGrad)" />
+                  <rect x="55" y="196" width="42" height="7" rx="3.5" fill="#EC9F6E" />
                 </g>
 
-                <!-- 책상 위 키보드 & 마우스 & 손 -->
+                <!-- 오른쪽 머그컵 & 김 -->
                 <g filter="url(#itemShadow)">
-                  <rect x="224" y="293" width="106" height="12" rx="4" fill="#FFFDF8" stroke="#CFC6B4" stroke-width="1.5" />
-                  <line x1="232" y1="297" x2="322" y2="297" stroke="#95A89D" stroke-width="2" stroke-dasharray="6 4" />
-                  <line x1="236" y1="301" x2="318" y2="301" stroke="#95A89D" stroke-width="2" stroke-dasharray="8 4" />
-
-                  <ellipse cx="358" cy="300" rx="20" ry="6" fill="#2D6A4F" opacity="0.28" />
-                  <rect x="349" y="293" width="18" height="10" rx="5" fill="#FFFDF8" stroke="#CFC6B4" stroke-width="1.5" />
-
-                  <ellipse cx="246" cy="293" rx="11" ry="7" fill="#FAD9BE" stroke="#DCA982" stroke-width="1.2" />
-                  <ellipse cx="312" cy="293" rx="11" ry="7" fill="#FAD9BE" stroke="#DCA982" stroke-width="1.2" />
-                </g>
-
-                <!-- 책상 왼쪽 화분 & 식물 -->
-                <g filter="url(#itemShadow)">
-                  <ellipse cx="86" cy="300" rx="24" ry="5" fill="#5C3A1B" opacity="0.25" />
-                  <path d="M86 266 C66 252, 54 232, 66 218 C78 228, 84 246, 86 266 Z" fill="url(#leafDark)" />
-                  <path d="M86 266 C106 250, 120 230, 108 214 C94 226, 88 244, 86 266 Z" fill="url(#leafDark)" />
-                  <path d="M86 264 C78 238, 78 212, 86 198 C95 212, 95 238, 86 264 Z" fill="url(#leafBright)" />
-                  <path d="M84 268 C62 264, 48 254, 52 242 C66 244, 76 254, 84 268 Z" fill="url(#leafBright)" />
-                  <path d="M88 268 C110 264, 124 252, 118 240 C104 244, 96 254, 88 268 Z" fill="url(#leafBright)" />
-                  <path d="M68 266 L104 266 L99 298 C98 300, 74 300, 73 298 Z" fill="url(#potGrad)" />
-                  <rect x="65" y="261" width="42" height="8" rx="4" fill="#E0946E" />
-                </g>
-
-                <!-- 책상 오른쪽 머그컵 & 김 -->
-                <g filter="url(#itemShadow)">
-                  <ellipse cx="456" cy="300" rx="24" ry="5" fill="#8C582B" />
-                  <path d="M472 272 C484 272, 484 290, 472 290" fill="none" stroke="#E8DFCE" stroke-width="5" stroke-linecap="round" />
-                  <rect x="438" y="266" width="36" height="32" rx="7" fill="url(#mugGrad)" />
-                  <rect x="438" y="278" width="36" height="6" fill="#2D6A4F" />
-                  <ellipse cx="456" cy="267" rx="16" ry="3.5" fill="#6F4E37" />
-                  <path d="M450 258 C446 251, 454 245, 450 238" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.85" />
-                  <path d="M462 256 C458 249, 466 243, 462 236" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.75" />
+                  <!-- 따뜻한 김 곡선 -->
+                  <path d="M378 192 Q373 184 378 176" fill="none" stroke="#89A896" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M388 190 Q393 182 388 174" fill="none" stroke="#89A896" stroke-width="2.2" stroke-linecap="round" />
+                  <!-- 머그 손잡이 -->
+                  <path d="M398 206 C408 206, 408 224, 398 224" fill="none" stroke="#1F4E37" stroke-width="4" stroke-linecap="round" />
+                  <!-- 머그 본체 -->
+                  <rect x="368" y="200" width="30" height="31" rx="7" fill="url(#mugGrad)" stroke="#C4D6C9" stroke-width="1.5" />
+                  <!-- 짙은 초록 띠 포인트 -->
+                  <rect x="369" y="211" width="28" height="7" fill="#1F4E37" />
                 </g>
               </svg>
             </div>
           </div>
 
-          <div class="scene-caption">
-            <p class="scene-caption-title">그림의 의미 · 작은 데이터 작업실</p>
-            <p class="scene-caption-text">
-              듀얼 모니터로 에너지 발전량과 시계열 패턴을 나란히 살피고, 단단한 나무 책상 위 초록 식물과 따뜻한 머그컵 곁에서 차분히 인사이트를 정리하는 윤서하의 분석 태도를 담았습니다.
-            </p>
-          </div>
-        </aside>
+          <p class="illustration-caption">
+            <strong>일러스트 의미:</strong> 듀얼 모니터의 발전량 추이 차트와 데이터 파이프라인은 복잡한 에너지 데이터를 구조화해 해답을 찾는 분석 과정을, 둥근 캐릭터와 초록 식물은 사람을 향한 따뜻한 시선과 지속 가능한 에너지 가치를, 나무 책상 위 머그컵은 꾸준한 탐구의 일상을 상징합니다.
+          </p>
+        </div>
       </div>
     </section>
 
-    <!-- 프로젝트 섹션 -->
+    <!-- 프로젝트 3개 섹션 -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">PROJECTS</span>
+          <p class="section-kicker">Featured Projects</p>
           <h2 class="section-title">주요 데이터 분석 프로젝트</h2>
-          <p class="section-subtitle">각 카드의 상세 보기를 누르면 문제 정의, 분석 과정, 성과와 모아빛에너지 직무 연관성을 확인할 수 있습니다.</p>
+          <p class="section-subtitle">
+            각 프로젝트의 <strong>상세 보기</strong>를 누르면 분석 배경, 방법론, 핵심 인사이트를 확인할 수 있습니다.
+          </p>
         </div>
 
-        <div class="project-grid">
+        <div class="projects-grid">
           <!-- 프로젝트 1 -->
           <article class="project-card">
             <div>
-              <span class="project-badge">모아빛에너지 직무 연계</span>
-              <h3 class="project-title">태양광 발전량 단기 예측 및 이상 설비 탐지 모델</h3>
+              <span class="project-badge">모아빛에너지 제안형 캡스톤</span>
+              <h3 class="project-title">태양광·풍력 발전량 단기 예측 및 이상 탐지 대시보드</h3>
               <p class="project-summary">
-                기상청 일사량·기온 데이터와 인버터 시계열 로그를 결합해 익일 시간대별 발전량을 예측하고 출력 저하 구간을 조기 탐지했습니다.
+                기상청 공공 예보 데이터와 과거 발전소 출력 로그를 결합해 24시간 발전량을 예측하고, 설비 출력 저하 구간을 조기에 포착하는 시각화 모델을 구축했습니다.
               </p>
-              <div class="project-metric">
-                <strong>핵심 성과:</strong> 기존 단순 이동평균 대비 예측 오차(MAE) 18.4% 개선
-              </div>
-              <ul class="project-tags">
-                <li>Python</li>
-                <li>LightGBM</li>
-                <li>시계열 분석</li>
-                <li>에너지 예측</li>
+              <div class="project-metric">예측 오차(MAPE) 기존 기준선 대비 4.8%p 개선</div>
+              <ul class="tag-list" aria-label="사용 기술">
+                <li class="tag">Python</li>
+                <li class="tag">LightGBM</li>
+                <li class="tag">SQL</li>
+                <li class="tag">Streamlit</li>
               </ul>
             </div>
-            <button type="button" class="btn-detail" data-project-id="0">상세 보기</button>
+            <button type="button" class="detail-btn" data-project-id="0">상세 보기</button>
           </article>
 
           <!-- 프로젝트 2 -->
           <article class="project-card">
             <div>
-              <span class="project-badge">별숲 데이터 챌린지 우수상</span>
-              <h3 class="project-title">상업지구 전력 피크 부하 패턴 진단 및 절감 대시보드</h3>
+              <span class="project-badge">여울데이터랩 인턴십</span>
+              <h3 class="project-title">수요반응(DR) 참여 사업장 세분화 및 이탈 방지 모델</h3>
               <p class="project-summary">
-                업종별 전력 사용량과 기온 민감도를 군집화하여 피크 부하 집중 시간대를 도출하고, 설비 가동 분산 시나리오를 제안했습니다.
+                여울데이터랩 인턴 기간 동안 시간대별 전력 감축 이행률과 정산 패턴을 분석해 사업장을 4개 유형으로 군집화하고, 맞춤형 알림 시나리오를 설계했습니다.
               </p>
-              <div class="project-metric">
-                <strong>핵심 성과:</strong> 상위 10% 고부하 점포 대상 피크 전력 11.2% 절감 시뮬레이션 도출
-              </div>
-              <ul class="project-tags">
-                <li>SQL</li>
-                <li>K-Means</li>
-                <li>Tableau</li>
-                <li>부하 분석</li>
+              <div class="project-metric">핵심 감축 참여군 유지율 +12.4% 개선 시나리오 도출</div>
+              <ul class="tag-list" aria-label="사용 기술">
+                <li class="tag">SQL</li>
+                <li class="tag">Python</li>
+                <li class="tag">K-Means</li>
+                <li class="tag">Tableau</li>
               </ul>
             </div>
-            <button type="button" class="btn-detail" data-project-id="1">상세 보기</button>
+            <button type="button" class="detail-btn" data-project-id="1">상세 보기</button>
           </article>
 
           <!-- 프로젝트 3 -->
           <article class="project-card">
             <div>
-              <span class="project-badge">여울데이터랩 인턴십</span>
-              <h3 class="project-title">B2B 구독 고객 이탈 조기 경보 파이프라인 구축</h3>
+              <span class="project-badge">별숲 데이터 챌린지 우수상</span>
+              <h3 class="project-title">도시 생활권 전력 피크 완화를 위한 ESS 우선 입지 분석</h3>
               <p class="project-summary">
-                흩어져 있던 고객 이용 로그와 문의 이력을 SQL 기반 마트로 통합하고, 주간 이탈 위험군을 자동 분류하는 리포트 체계를 구축했습니다.
+                별숲 데이터 챌린지에서 상업·주거 혼합 지역의 시간대별 부하 집중도를 공간 데이터로 분석해 에너지저장장치(ESS) 배치 우선순위를 제안했습니다.
               </p>
-              <div class="project-metric">
-                <strong>핵심 성과:</strong> 주간 리포트 집계 시간 4시간에서 20분으로 단축
-              </div>
-              <ul class="project-tags">
-                <li>PostgreSQL</li>
-                <li>Python ETL</li>
-                <li>로지스틱 회귀</li>
-                <li>BI 자동화</li>
+              <div class="project-metric">상위 15% 혼잡 격자 선별로 피크 부하 9.2% 완화 추정</div>
+              <ul class="tag-list" aria-label="사용 기술">
+                <li class="tag">Python</li>
+                <li class="tag">GeoPandas</li>
+                <li class="tag">시계열 분석</li>
+                <li class="tag">QGIS</li>
               </ul>
             </div>
-            <button type="button" class="btn-detail" data-project-id="2">상세 보기</button>
+            <button type="button" class="detail-btn" data-project-id="2">상세 보기</button>
           </article>
         </div>
       </div>
@@ -1300,36 +1162,63 @@
     <section id="skills" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">COMPETENCIES</span>
-          <h2 class="section-title">핵심 역량</h2>
-          <p class="section-subtitle">경영정보학적 비즈니스 이해를 바탕으로 데이터 수집부터 모델링, 현장 의사결정 시각화까지 연결합니다.</p>
+          <p class="section-kicker">Core Competencies</p>
+          <h2 class="section-title">데이터 &amp; 경영정보 역량</h2>
+          <p class="section-subtitle">
+            데이터 추출부터 예측 모델링, 현업 의사결정 시각화까지 전 과정을 연결합니다.
+          </p>
         </div>
 
         <div class="skills-grid">
           <div class="skill-card">
-            <h3 class="skill-card-title">데이터 분석 · 예측 모델링</h3>
-            <ul class="skill-list">
-              <li><strong>Python (Pandas, NumPy, Scikit-learn):</strong> 결측치·이상치 정제, 피처 엔지니어링, 회귀·분류 모델 구현</li>
-              <li><strong>시계열 및 통계 분석:</strong> 계절성 분해, 기상 변수 상관분석, 가설 검정 기반 원인 진단</li>
-              <li><strong>검증 체계 설계:</strong> 시계열 교차검증(TimeSeriesSplit)을 통한 현실적인 예측 오차 평가</li>
+            <h3>데이터 분석 및 예측 모델링</h3>
+            <p>
+              시계열 분해, 회귀 및 트리 기반 앙상블 모델을 활용해 발전량·수요량 변동을 예측하고, 통계적 가설검정으로 개선 효과를 객관적으로 검증합니다.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Python (Pandas · NumPy)</li>
+              <li class="tag">Scikit-learn</li>
+              <li class="tag">LightGBM</li>
+              <li class="tag">통계 가설검정</li>
             </ul>
           </div>
 
           <div class="skill-card">
-            <h3 class="skill-card-title">데이터 처리 · 시각화 BI</h3>
-            <ul class="skill-list">
-              <li><strong>SQL (PostgreSQL, MySQL):</strong> 윈도우 함수, CTE를 활용한 대용량 로그 집계 및 분석 마트 설계</li>
-              <li><strong>ETL 자동화 기초:</strong> 반복 전처리 스크립트 모듈화 및 데이터 품질 검증 체크리스트 운영</li>
-              <li><strong>Tableau · Power BI:</strong> 실무진의 빠른 판단을 돕는 KPI 중심 대시보드 스토리텔링</li>
+            <h3>데이터베이스 및 전처리 자동화</h3>
+            <p>
+              대용량 시계열 센서 로그의 결측치·이상치를 정제하고, 윈도우 함수와 CTE를 활용한 효율적인 SQL 쿼리로 분석 마트를 구성합니다.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">PostgreSQL / MySQL</li>
+              <li class="tag">SQL 윈도우 함수</li>
+              <li class="tag">데이터 품질 검증</li>
+              <li class="tag">Git 버전 관리</li>
             </ul>
           </div>
 
           <div class="skill-card">
-            <h3 class="skill-card-title">경영정보 · 도메인 기획</h3>
-            <ul class="skill-list">
-              <li><strong>비즈니스 프로세스 분석:</strong> 현장 운영 병목을 정의하고 데이터 기반 개선 지표(KPI) 수립</li>
-              <li><strong>에너지 데이터 이해:</strong> 발전량 변동성, 피크 부하 관리, 설비 효율 지표에 대한 지속적 학습</li>
-              <li><strong>명료한 커뮤니케이션:</strong> 비전공 이해관계자도 즉시 이해할 수 있는 분석 보고서 작성</li>
+            <h3>BI 대시보드 및 인사이트 시각화</h3>
+            <p>
+              실무자가 한눈에 핵심 KPI와 이상 징후를 파악할 수 있도록 직관적인 대시보드와 스토리텔링 중심의 분석 보고서를 설계합니다.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Tableau</li>
+              <li class="tag">Power BI</li>
+              <li class="tag">Streamlit</li>
+              <li class="tag">KPI 설계</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>경영정보학(MIS) 비즈니스 이해</h3>
+            <p>
+              솔담대학교 경영정보학과 전공을 통해 정보시스템 아키텍처, 운영 프로세스 최적화, 데이터 기반 수익·비용 구조 분석 역량을 길렀습니다.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">비즈니스 프로세스 분석</li>
+              <li class="tag">전력·ESG 도메인 학습</li>
+              <li class="tag">요구사항 정의</li>
+              <li class="tag">협업 문서화</li>
             </ul>
           </div>
         </div>
@@ -1340,244 +1229,229 @@
     <section id="activities" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">EXPERIENCE & ACTIVITIES</span>
-          <h2 class="section-title">활동 기록</h2>
-          <p class="section-subtitle">실무 인턴십, 데이터 경진대회, 전공 학술 활동을 통해 쌓아온 기록입니다.</p>
+          <p class="section-kicker">Experience &amp; Activities</p>
+          <h2 class="section-title">활동 및 경험 기록</h2>
+          <p class="section-subtitle">
+            현업 데이터 실무와 데이터 경진대회, 학내 연구 활동을 통해 문제 해결 경험을 쌓았습니다.
+          </p>
         </div>
 
-        <div class="timeline-list">
-          <article class="timeline-item">
+        <div class="timeline">
+          <div class="timeline-item">
             <div class="timeline-top">
               <h3 class="timeline-role">여울데이터랩 · 데이터 분석 인턴</h3>
               <span class="timeline-period">2026.03 – 2026.08 (가상 이력)</span>
             </div>
             <p class="timeline-desc">
-              B2B SaaS 고객사의 이용 로그 정제 및 이탈 징후 분석을 담당했습니다. SQL 데이터 마트를 정비하고 주간 모니터링 대시보드를 구축해 운영팀의 선제적 고객 응대를 지원했습니다.
+              에너지·생활 데이터 분석팀 인턴으로 참여해 고객 이용 로그 정제 파이프라인을 보조하고, SQL 기반 주간 핵심 지표 리포트를 자동화했습니다. 수요반응(DR) 참여 사업장 세분화 분석을 수행해 운영팀에 맞춤형 리텐션 가이드를 제안했습니다.
             </p>
-          </article>
+          </div>
 
-          <article class="timeline-item">
+          <div class="timeline-item">
             <div class="timeline-top">
-              <h3 class="timeline-role">별숲 데이터 챌린지 · 우수상 수상</h3>
-              <span class="timeline-period">2025.11 (가상 이력)</span>
+              <h3 class="timeline-role">별숲 데이터 챌린지 · 본선 우수상 (팀장)</h3>
+              <span class="timeline-period">2025.10 – 2025.11 (가상 이력)</span>
             </div>
             <p class="timeline-desc">
-              공공 전력 사용량 데이터와 기상 관측 데이터를 결합해 상업지구의 피크 부하 원인을 분석했습니다. 시간대별 냉난방 부하 분산 전략과 시각화 대시보드를 제안해 우수상을 수상했습니다.
+              3인 팀의 팀장으로서 공공 전력 사용량, 기상 관측, 건축물 용도 데이터를 통합했습니다. 전력 피크 시간대 부하 집중 구역을 도출하는 공간·시계열 결합 모델을 설계해 본선 우수상을 수상했습니다.
             </p>
-          </article>
+          </div>
 
-          <article class="timeline-item">
+          <div class="timeline-item">
             <div class="timeline-top">
-              <h3 class="timeline-role">솔담대학교 경영정보학과 · 학술 소모임 '데이터브릿지' 팀장</h3>
+              <h3 class="timeline-role">솔담대학교 경영정보학과 · 데이터 학회 '인사이트랩' 학술부장</h3>
               <span class="timeline-period">2024.09 – 2026.02 (가상 이력)</span>
             </div>
             <p class="timeline-desc">
-              전공생 16명과 함께 매주 SQL·Python 실습 스터디와 공공데이터 분석 세미나를 기획·운영했습니다. 신재생에너지 발전 통계 리포트를 팀 프로젝트로 완주하며 에너지 데이터 분야로 진로를 구체화했습니다.
+              신입 부원 대상 SQL·Python 데이터 분석 기초 세션을 기획·진행하고, 재생에너지 및 스마트그리드 공공 데이터를 활용한 학기말 프로젝트 발표회를 운영했습니다.
             </p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- 연락처 섹션 -->
-    <section id="contact" class="section">
+    <section id="contact" class="contact-section">
       <div class="container">
         <div class="contact-box">
-          <div class="contact-info">
+          <div>
             <h2>모아빛에너지와 함께 성장할 준비가 되어 있습니다</h2>
             <p>
-              데이터로 에너지 현장의 불확실성을 줄이고 운영 가치를 높이는 일에 대해 언제든 이야기 나누고 싶습니다. 아래 이메일 주소를 복사해 편하게 연락해 주세요.
+              데이터로 에너지 효율과 고객 가치를 높이는 일에 대해 언제든 이야기 나누고 싶습니다.
+              아래 이메일로 연락해 주시면 빠르게 회신드리겠습니다.
             </p>
           </div>
 
-          <div class="contact-action">
-            <div class="email-pill">
-              <span class="email-text" id="emailAddress">seoha@example.com</span>
-              <button type="button" class="btn-copy" id="copyEmailBtn">이메일 복사</button>
-            </div>
-            <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+          <div class="contact-actions">
+            <a href="mailto:seoha@example.com" class="email-pill">seoha@example.com</a>
+            <button type="button" class="copy-btn" id="copyEmailBtn">이메일 복사</button>
+            <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 푸터 -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-disclaimer">
-        ※ 본 포트폴리오의 윤서하, 솔담대학교, 모아빛에너지, 여울데이터랩, 별숲 데이터 챌린지 및 모든 프로젝트·수상 기록은 예시를 위해 제작된 가상 이력입니다.
-      </p>
-      <p>© 2026 윤서하 · 솔담대학교 경영정보학과 가상 포트폴리오 (seoha@example.com)</p>
+    <div class="container">
+      <p>© 2026 윤서하 (솔담대학교 경영정보학과) · 본 사이트의 모든 인물·소속·프로젝트 이력은 가상 샘플입니다.</p>
     </div>
   </footer>
 
   <!-- 프로젝트 상세 보기 모달 -->
-  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div
+    class="modal-backdrop"
+    id="projectModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-hidden="true"
+  >
     <div class="modal-dialog">
       <div class="modal-header">
         <div>
-          <span class="modal-badge" id="modalBadge">카테고리</span>
+          <span class="project-badge" id="modalBadge">프로젝트 구분</span>
           <h3 class="modal-title" id="modalTitle">프로젝트 제목</h3>
         </div>
-        <button type="button" class="modal-close-icon" id="modalCloseIcon" aria-label="상세 창 닫기">×</button>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="상세 창 닫기">✕</button>
       </div>
 
-      <div class="modal-body">
-        <div class="modal-block">
-          <h4>진행 기간 및 역할</h4>
-          <p id="modalRole"></p>
-        </div>
-
-        <div class="modal-block">
-          <h4>문제 배경</h4>
-          <p id="modalBackground"></p>
-        </div>
-
-        <div class="modal-block">
-          <h4>데이터 분석 및 해결 과정</h4>
-          <p id="modalProcess"></p>
-        </div>
-
-        <div class="modal-block">
-          <h4>주요 결과 및 성과</h4>
-          <p id="modalResult"></p>
-        </div>
-
-        <div class="modal-block">
-          <h4>활용 기술</h4>
-          <ul class="modal-tech-list" id="modalTechList"></ul>
-        </div>
-
-        <div class="modal-block modal-highlight">
-          <h4>모아빛에너지 직무 연관성</h4>
-          <p id="modalRelevance"></p>
-        </div>
+      <div class="modal-block">
+        <h4>1. 배경 및 해결하고자 한 문제</h4>
+        <p id="modalProblem"></p>
       </div>
 
-      <div class="modal-footer">
-        <button type="button" class="btn btn-primary" id="modalCloseBtn">닫기</button>
+      <div class="modal-block">
+        <h4>2. 데이터 구성 및 분석 방법</h4>
+        <p id="modalMethod"></p>
+      </div>
+
+      <div class="modal-block">
+        <h4>3. 핵심 결과 및 비즈니스 기여</h4>
+        <p id="modalResult"></p>
+      </div>
+
+      <div class="modal-block">
+        <h4>4. 사용 기술 및 도구</h4>
+        <ul class="tag-list" id="modalTags"></ul>
       </div>
     </div>
   </div>
 
   <script>
     (function () {
-      // 1. 모바일 메뉴 토글
-      var menuToggle = document.getElementById("menuToggle");
-      var primaryNav = document.getElementById("primaryNav");
+      /* 1. 모바일 내비게이션 메뉴 제어 */
+      const menuToggle = document.getElementById("menuToggle");
+      const primaryNav = document.getElementById("primaryNav");
+      const navLinks = document.querySelectorAll(".nav-link");
 
       if (menuToggle && primaryNav) {
         menuToggle.addEventListener("click", function () {
-          var isOpen = primaryNav.classList.toggle("is-open");
+          const isOpen = primaryNav.classList.toggle("is-open");
           menuToggle.setAttribute("aria-expanded", String(isOpen));
-          menuToggle.textContent = isOpen ? "메뉴 닫기" : "메뉴 열기";
         });
 
-        var navLinks = primaryNav.querySelectorAll("a");
-        for (var i = 0; i < navLinks.length; i++) {
-          navLinks[i].addEventListener("click", function () {
-            if (primaryNav.classList.contains("is-open")) {
-              primaryNav.classList.remove("is-open");
-              menuToggle.setAttribute("aria-expanded", "false");
-              menuToggle.textContent = "메뉴 열기";
-            }
+        navLinks.forEach(function (link) {
+          link.addEventListener("click", function () {
+            primaryNav.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            navLinks.forEach(function (item) {
+              item.classList.remove("active");
+            });
+            link.classList.add("active");
           });
-        }
+        });
       }
 
-      // 2. 프로젝트 상세 데이터 및 모달 제어
-      var projectDetails = [
+      /* 2. 프로젝트 상세 보기 모달 데이터 및 동작 */
+      const projectDetails = [
         {
-          badge: "모아빛에너지 직무 연계 프로젝트 (가상 예시)",
-          title: "태양광 발전량 단기 예측 및 이상 설비 탐지 모델",
-          role: "2026.09 – 2026.11 | 개인 심화 프로젝트 (데이터 전처리·예측 모델링·이상 탐지 로직 설계 100%)",
-          background: "신재생에너지 발전소는 구름량, 일사량, 모듈 온도 변화에 따라 시간대별 출력 변동성이 커 발전량 예측 오차가 운영 계획 부담으로 이어집니다. 또한 일시적 음영과 실제 인버터 효율 저하를 구분하기 어려운 문제가 있었습니다.",
-          process: "공공 태양광 발전 실적과 기상청 관측 데이터를 시간 단위로 병합하고, 태양 고도각·직전 3시간 일사량 변화율·이동 표준편차 파생변수를 생성했습니다. 시계열 교차검증 기반 LightGBM 회귀 모델로 기준 발전량을 예측하고, 예측치 대비 실측치 잔차가 연속 임계치를 벗어나는 구간을 설비 점검 후보로 추출했습니다.",
-          result: "기존 단순 이동평균 기준선 대비 평균 절대 오차(MAE)를 18.4% 낮췄으며, 테스트 데이터 내 출력 저하 이상 구간 14건 중 12건을 조기에 식별했습니다.",
-          tech: ["Python", "Pandas", "LightGBM", "TimeSeriesSplit", "잔차 기반 이상 탐지"],
-          relevance: "모아빛에너지의 분산형 태양광 발전 자원 모니터링 및 익일 발전량 예측 정확도 개선 업무에 즉시 적용할 수 있는 데이터 파이프라인과 피처 설계 역량을 검증한 프로젝트입니다."
+          badge: "모아빛에너지 제안형 캡스톤",
+          title: "태양광·풍력 발전량 단기 예측 및 이상 탐지 대시보드",
+          problem:
+            "기상 변화에 따라 변동성이 큰 분산형 재생에너지 발전소는 단기 출력 예측 오차가 커질수록 전력 계통 안정성과 정산 효율이 저하됩니다. 기존 단순 이동평균 방식은 급격한 일사량·풍속 변화를 충분히 반영하지 못했습니다.",
+          method:
+            "시간별 기상 관측·예보 데이터(일사량, 운량, 기온, 풍속)와 인버터 출력 로그를 결합해 파생 변수를 생성하고, LightGBM 회귀 모델로 24시간 단기 발전량을 예측했습니다. 예측 신뢰구간을 벗어나는 구간은 자동 이상 알림 대상으로 분류했습니다.",
+          result:
+            "검증 데이터 기준 예측 오차(MAPE)를 기존 기준선 대비 4.8%p 낮췄으며, Streamlit 기반 운영 대시보드를 구현해 시간대별 발전 추이와 점검 필요 설비를 한눈에 파악할 수 있도록 설계했습니다.",
+          tags: ["Python", "LightGBM", "SQL", "Streamlit", "시계열 파생변수"]
         },
         {
-          badge: "별숲 데이터 챌린지 우수상 (가상 예시)",
-          title: "상업지구 전력 피크 부하 패턴 진단 및 절감 대시보드",
-          role: "2025.10 – 2025.11 | 3인 팀 프로젝트 (팀장 · SQL 데이터 정제, 군집 분석 및 발표 총괄)",
-          background: "여름철과 겨울철 특정 시간대에 집중되는 상업지구의 전력 피크 부하는 기본요금 상승과 전력망 부담을 유발하지만, 업종별 부하 발생 원인이 달라 일괄적인 절감 가이드가 효과를 내기 어려웠습니다.",
-          process: "시간대별 전력 사용량과 기온·습도 데이터를 SQL로 정제해 업종별 부하 프로파일을 생성했습니다. K-Means 군집 분석으로 상점을 '주간 냉방 집중형', '야간 영업형', '상시 기저부하형'으로 분류하고, Tableau 인터랙티브 대시보드로 군집별 피크 발생 시간과 절감 시나리오를 시각화했습니다.",
-          result: "상위 10% 고부하 상점군에서 공조기 예냉·순차 가동을 적용할 경우 피크 시간대 전력 사용량을 최대 11.2% 완화할 수 있음을 정량적으로 제시해 별숲 데이터 챌린지 우수상을 수상했습니다.",
-          tech: ["SQL", "Python", "K-Means Clustering", "Tableau", "피크 부하 시뮬레이션"],
-          relevance: "전력 수요 관리와 에너지 효율 컨설팅에서 고객군별 소비 패턴을 구조화하고, 실행 가능한 절감 방안을 직관적인 대시보드로 전달하는 역량을 보여줍니다."
+          badge: "여울데이터랩 인턴십",
+          title: "수요반응(DR) 참여 사업장 세분화 및 이탈 방지 모델",
+          problem:
+            "여울데이터랩 인턴십 기간 중 일부 참여 사업장이 감축 요청에 반복적으로 미이행하거나 계약 갱신 시점에 이탈하는 현상이 확인되었습니다. 업종과 부하 패턴이 다른 사업장에 동일한 안내 방식을 적용하는 한계를 개선하고자 했습니다.",
+          method:
+            "SQL로 최근 12개월 감축 이행률, 피크 시간대 전력 사용 패턴, 알림 응답 속도를 집계한 뒤 K-Means 군집 분석으로 사업장을 4개 세그먼트로 분류했습니다. 군집별 이탈 위험 요인을 도출해 사전 리마인드 시나리오를 제안했습니다.",
+          result:
+            "감축 여력이 높으나 알림 반응이 늦은 '잠재 우수군'을 별도 도출해 맞춤형 사전 안내 시나리오를 설계했으며, 운영팀 시뮬레이션 기준 핵심 고객군 유지율 12.4% 개선 효과를 기대할 수 있는 안을 보고했습니다.",
+          tags: ["SQL", "Python", "K-Means", "Tableau", "코호트 분석"]
         },
         {
-          badge: "여울데이터랩 인턴십 프로젝트 (가상 예시)",
-          title: "B2B 구독 고객 이탈 조기 경보 파이프라인 구축",
-          role: "2026.05 – 2026.08 | 여울데이터랩 데이터 분석 인턴 (데이터 마트 구축·이탈 스코어링·주간 리포트 자동화)",
-          background: "고객 성공팀이 매주 수작업으로 엑셀을 취합해 사용량 감소 고객을 파악하느라 집계에 많은 시간이 소요되었고, 계약 갱신 직전에야 이탈 위험을 인지하는 한계가 있었습니다.",
-          process: "흩어져 있던 기능별 접속 로그, API 호출 빈도, 기술 지원 티켓 데이터를 PostgreSQL 분석 마트로 통합했습니다. 최근 4주 활동 감소율과 핵심 기능 사용 비중을 반영한 이탈 위험 점수 모델을 설계하고, 매주 월요일 위험 등급별 고객 리스트가 자동 갱신되도록 구성했습니다.",
-          result: "주간 현황 집계 시간을 기존 4시간에서 20분으로 약 91% 단축했으며, 파일럿 운영 2개월 동안 위험군 선제 안내를 통해 핵심 기능 재활성화율을 15% 높였습니다.",
-          tech: ["PostgreSQL", "Python ETL", "Scikit-learn", "로지스틱 회귀", "KPI 리포트 자동화"],
-          relevance: "모아빛에너지의 기업 고객 및 발전소 운영 파트너 관리 과정에서 정형·로그 데이터를 안정적으로 통합하고, 실무진이 바로 활용할 수 있는 자동화 지표를 구축하는 데 기여할 수 있습니다."
+          badge: "별숲 데이터 챌린지 우수상",
+          title: "도시 생활권 전력 피크 완화를 위한 ESS 우선 입지 분석",
+          problem:
+            "별숲 데이터 챌린지에서 여름·겨울철 특정 시간대에 집중되는 도심 배전 부하 문제를 다루었습니다. 한정된 예산으로 에너지저장장치(ESS)를 설치할 때 피크 저감 효과가 가장 큰 우선 입지를 데이터로 선정해야 했습니다.",
+          method:
+            "공공 전력 사용량, 건물 용도 면적, 기온 민감도 지표를 격자 단위로 결합해 시간대별 부하 집중 지수를 산출했습니다. GeoPandas와 QGIS로 고부하 밀집 구역을 시각화하고 우선순위 스코어링 모델을 구축했습니다.",
+          result:
+            "전체 대상 구역 중 상위 15% 핵심 혼잡 격자를 도출해 집중 배치 시 피크 부하를 약 9.2% 완화할 수 있는 시나리오를 제시했으며, 논리적 타당성과 시각화 완성도를 인정받아 본선 우수상을 수상했습니다.",
+          tags: ["Python", "GeoPandas", "QGIS", "공간 데이터 분석", "시각화"]
         }
       ];
 
-      var modal = document.getElementById("projectModal");
-      var modalBadge = document.getElementById("modalBadge");
-      var modalTitle = document.getElementById("modalTitle");
-      var modalRole = document.getElementById("modalRole");
-      var modalBackground = document.getElementById("modalBackground");
-      var modalProcess = document.getElementById("modalProcess");
-      var modalResult = document.getElementById("modalResult");
-      var modalTechList = document.getElementById("modalTechList");
-      var modalRelevance = document.getElementById("modalRelevance");
-      var modalCloseIcon = document.getElementById("modalCloseIcon");
-      var modalCloseBtn = document.getElementById("modalCloseBtn");
-      var lastFocusedTrigger = null;
+      const modal = document.getElementById("projectModal");
+      const modalBadge = document.getElementById("modalBadge");
+      const modalTitle = document.getElementById("modalTitle");
+      const modalProblem = document.getElementById("modalProblem");
+      const modalMethod = document.getElementById("modalMethod");
+      const modalResult = document.getElementById("modalResult");
+      const modalTags = document.getElementById("modalTags");
+      const modalCloseBtn = document.getElementById("modalCloseBtn");
+      const detailButtons = document.querySelectorAll(".detail-btn");
+      let lastFocusedButton = null;
 
-      function openProjectModal(index, triggerEl) {
-        var item = projectDetails[index];
+      function openProjectModal(index) {
+        const item = projectDetails[index];
         if (!item || !modal) return;
 
-        lastFocusedTrigger = triggerEl || null;
         modalBadge.textContent = item.badge;
         modalTitle.textContent = item.title;
-        modalRole.textContent = item.role;
-        modalBackground.textContent = item.background;
-        modalProcess.textContent = item.process;
+        modalProblem.textContent = item.problem;
+        modalMethod.textContent = item.method;
         modalResult.textContent = item.result;
-        modalRelevance.textContent = item.relevance;
 
-        modalTechList.innerHTML = "";
-        for (var i = 0; i < item.tech.length; i++) {
-          var li = document.createElement("li");
-          li.textContent = item.tech[i];
-          modalTechList.appendChild(li);
-        }
+        modalTags.innerHTML = "";
+        item.tags.forEach(function (tagText) {
+          const li = document.createElement("li");
+          li.className = "tag";
+          li.textContent = tagText;
+          modalTags.appendChild(li);
+        });
 
         modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
         modalCloseBtn.focus();
       }
 
       function closeProjectModal() {
-        if (!modal) return;
+        if (!modal || !modal.classList.contains("is-open")) return;
         modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
-        if (lastFocusedTrigger) {
-          lastFocusedTrigger.focus();
+        if (lastFocusedButton) {
+          lastFocusedButton.focus();
         }
       }
 
-      var detailButtons = document.querySelectorAll(".btn-detail");
-      for (var j = 0; j < detailButtons.length; j++) {
-        detailButtons[j].addEventListener("click", function () {
-          var idx = Number(this.getAttribute("data-project-id"));
-          openProjectModal(idx, this);
+      detailButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          lastFocusedButton = btn;
+          const idx = Number(btn.getAttribute("data-project-id"));
+          openProjectModal(idx);
         });
-      }
-
-      if (modalCloseIcon) {
-        modalCloseIcon.addEventListener("click", closeProjectModal);
-      }
+      });
 
       if (modalCloseBtn) {
         modalCloseBtn.addEventListener("click", closeProjectModal);
@@ -1592,107 +1466,83 @@
       }
 
       document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape" && modal && modal.classList.contains("is-open")) {
+        if (event.key === "Escape") {
           closeProjectModal();
         }
       });
 
-      // 3. 이메일 복사 기능
-      var copyEmailBtn = document.getElementById("copyEmailBtn");
-      var emailAddress = document.getElementById("emailAddress");
-      var copyFeedback = document.getElementById("copyFeedback");
+      /* 3. 이메일 복사 기능 */
+      const copyEmailBtn = document.getElementById("copyEmailBtn");
+      const copyFeedback = document.getElementById("copyFeedback");
+      const emailText = "seoha@example.com";
 
-      function fallbackCopy(text) {
-        var textarea = document.createElement("textarea");
-        textarea.value = text;
-        textarea.setAttribute("readonly", "");
-        textarea.style.position = "fixed";
-        textarea.style.opacity = "0";
-        document.body.appendChild(textarea);
-        textarea.select();
-        document.execCommand("copy");
-        document.body.removeChild(textarea);
-      }
-
-      if (copyEmailBtn && emailAddress && copyFeedback) {
+      if (copyEmailBtn && copyFeedback) {
         copyEmailBtn.addEventListener("click", function () {
-          var emailText = emailAddress.textContent.trim();
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(emailText).then(function () {
-              copyFeedback.textContent = "이메일 주소가 복사되었습니다: " + emailText;
+              copyFeedback.textContent = "이메일 주소(seoha@example.com)가 클립보드에 복사되었습니다.";
             }).catch(function () {
-              fallbackCopy(emailText);
-              copyFeedback.textContent = "이메일 주소가 복사되었습니다: " + emailText;
+              copyFeedback.textContent = "복사에 실패했습니다. seoha@example.com 주소를 직접 선택해 주세요.";
             });
           } else {
-            fallbackCopy(emailText);
-            copyFeedback.textContent = "이메일 주소가 복사되었습니다: " + emailText;
+            copyFeedback.textContent = "이메일 주소: seoha@example.com";
           }
         });
       }
 
-      // 4. .scene-motion 작업실 부드러운 모션 제어
-      var sceneMotion = document.getElementById("sceneMotion");
-      var motionToggleBtn = document.getElementById("motionToggleBtn");
-      var motionStatusText = document.getElementById("motionStatusText");
+      /* 4. .scene-motion 데이터 작업실 부드러운 애니메이션 제어 */
+      const sceneMotion = document.getElementById("sceneMotion");
+      const motionToggleBtn = document.getElementById("motionToggleBtn");
+      const motionStatus = document.getElementById("motionStatus");
+      const motionStatusText = document.getElementById("motionStatusText");
 
       if (sceneMotion && motionToggleBtn) {
-        var reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-        var desktopPointerQuery = window.matchMedia("(hover: hover) and (pointer: fine)");
+        const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const coarsePointerQuery = window.matchMedia("(pointer: coarse)");
 
-        var isDesktopPointer = desktopPointerQuery.matches;
-        var isPaused = reducedMotionQuery.matches;
-        var rafId = null;
-        var lastTimestamp = null;
-        var elapsedMs = 0;
-
-        // 포인터 및 스크롤 보간 상태
-        var targetNx = 0;
-        var targetNy = 0;
-        var currentNx = 0;
-        var currentNy = 0;
-        var currentScrollY = 0;
-
-        var FLOAT_PERIOD_MS = 7000;
-        var FLOAT_AMPLITUDE_PX = 5;
-        var MAX_SCROLL_UP_PX = 20;
-        var MAX_TILT_DEG = 4;
-
-        function resetSceneTransform() {
-          targetNx = 0;
-          targetNy = 0;
-          currentNx = 0;
-          currentNy = 0;
-          currentScrollY = 0;
-          sceneMotion.style.transform =
-            "perspective(900px) translate3d(0px, 0px, 0) rotateX(0deg) rotateY(0deg)";
+        function isTouchEnvironment() {
+          return (
+            coarsePointerQuery.matches ||
+            "ontouchstart" in window ||
+            (navigator.maxTouchPoints && navigator.maxTouchPoints > 0)
+          );
         }
+
+        function clamp(value, min, max) {
+          return Math.min(Math.max(value, min), max);
+        }
+
+        let isPaused = reducedMotionQuery.matches;
+        let rafId = null;
+        let lastTimestamp = null;
+        let elapsedMs = 0;
+
+        // 목표값과 현재 보간값
+        let targetPointerX = 0; // -1 ~ 1
+        let targetPointerY = 0; // -1 ~ 1
+        let currentPointerX = 0;
+        let currentPointerY = 0;
+        let currentScrollYOffset = 0;
 
         function updateMotionUI() {
           if (isPaused) {
             motionToggleBtn.textContent = "움직임 재생";
             motionToggleBtn.setAttribute("aria-pressed", "true");
-            if (motionStatusText) {
-              motionStatusText.textContent = reducedMotionQuery.matches
-                ? "모션 축소 설정 · 정지됨"
-                : "작업실 모션 정지됨";
-            }
+            motionStatus.classList.add("is-paused");
+            motionStatusText.textContent = reducedMotionQuery.matches
+              ? "움직임 멈춤 (모션 축소 반영)"
+              : "움직임 멈춤";
           } else {
             motionToggleBtn.textContent = "움직임 멈춤";
             motionToggleBtn.setAttribute("aria-pressed", "false");
-            if (motionStatusText) {
-              motionStatusText.textContent = isDesktopPointer
-                ? "작업실 모션 실행 중"
-                : "작업실 모션 실행 중 (터치 모드)";
-            }
+            motionStatus.classList.remove("is-paused");
+            motionStatusText.textContent = "작업실 모션 실행 중";
           }
         }
 
-        function computeTargetScrollY() {
-          var scrollY = window.scrollY || window.pageYOffset || 0;
-          var scrollRange = Math.max(window.innerHeight * 0.75, 420);
-          var progress = Math.min(Math.max(scrollY / scrollRange, 0), 1);
-          return -progress * MAX_SCROLL_UP_PX;
+        function applyNeutralTransform() {
+          sceneMotion.style.transform =
+            "translate3d(0px, 0px, 0px) rotateX(0deg) rotateY(0deg)";
         }
 
         function stopAnimationLoop() {
@@ -1703,7 +1553,7 @@
           lastTimestamp = null;
         }
 
-        function animateScene(timestamp) {
+        function animateStudio(timestamp) {
           if (isPaused || document.hidden) {
             rafId = null;
             lastTimestamp = null;
@@ -1714,91 +1564,109 @@
             lastTimestamp = timestamp;
           }
 
-          // 탭 복귀나 프레임 지연 시 급격한 도약을 막기 위해 dt 상한 설정
-          var dt = Math.min((timestamp - lastTimestamp) / 1000, 0.1);
+          // 프레임 드롭이나 탭 복귀 시 급격한 점프 방지 (최대 100ms)
+          const deltaMs = Math.min(timestamp - lastTimestamp, 100);
           lastTimestamp = timestamp;
-          elapsedMs += dt * 1000;
+          elapsedMs += deltaMs;
 
-          // 1) 약 7초 주기로 위아래 5px 부유
-          var floatY = Math.sin((elapsedMs / FLOAT_PERIOD_MS) * Math.PI * 2) * FLOAT_AMPLITUDE_PX;
+          // 시간 기반 지수 감쇠 보간 계수
+          const lerpAlpha = 1 - Math.exp(-deltaMs * 0.008);
 
-          // 2) 스크롤 시 위로 최대 20px 부드럽게 이동
-          var targetScrollY = computeTargetScrollY();
-          var easing = 1 - Math.exp(-dt * 8);
-          currentScrollY += (targetScrollY - currentScrollY) * easing;
+          // 1) 약 7초(7000ms) 주기로 위아래 5px 부유
+          const floatPeriodMs = 7000;
+          const floatAmplitudePx = 5;
+          const floatY =
+            Math.sin((elapsedMs / floatPeriodMs) * Math.PI * 2) * floatAmplitudePx;
 
-          // 3) PC 환경에서만 마우스 추적 및 최대 4도 기울기 적용
-          if (!isDesktopPointer) {
-            targetNx = 0;
-            targetNy = 0;
-          }
-          currentNx += (targetNx - currentNx) * easing;
-          currentNy += (targetNy - currentNy) * easing;
+          // 2) PC 마우스 추적 및 최대 4도 기울기 제한 (모바일 터치에서는 비활성화)
+          const touchMode = isTouchEnvironment();
+          const goalX = touchMode ? 0 : targetPointerX;
+          const goalY = touchMode ? 0 : targetPointerY;
 
-          var mouseX = isDesktopPointer ? currentNx * 7 : 0;
-          var mouseY = isDesktopPointer ? currentNy * 5 : 0;
+          currentPointerX += (goalX - currentPointerX) * lerpAlpha;
+          currentPointerY += (goalY - currentPointerY) * lerpAlpha;
 
-          var tiltY = isDesktopPointer ? currentNx * MAX_TILT_DEG : 0;
-          var tiltX = isDesktopPointer ? -currentNy * MAX_TILT_DEG : 0;
+          const translateX = touchMode ? 0 : currentPointerX * 7;
+          const mouseOffsetY = touchMode ? 0 : currentPointerY * 5;
+          const tiltY = touchMode ? 0 : clamp(currentPointerX * 4, -4, 4);
+          const tiltX = touchMode ? 0 : clamp(-currentPointerY * 4, -4, 4);
 
-          // 합성 기울기도 최대 4도를 넘지 않도록 제한
-          var tiltNorm = Math.hypot(tiltX, tiltY);
-          if (tiltNorm > MAX_TILT_DEG) {
-            var tiltScale = MAX_TILT_DEG / tiltNorm;
-            tiltX *= tiltScale;
-            tiltY *= tiltScale;
-          }
+          // 3) 스크롤 시 위로 최대 20px 이동
+          const maxScrollRange = Math.max(window.innerHeight * 0.85, 420);
+          const scrollProgress = clamp(window.scrollY / maxScrollRange, 0, 1);
+          const targetScrollYOffset = -scrollProgress * 20;
+          currentScrollYOffset +=
+            (targetScrollYOffset - currentScrollYOffset) * lerpAlpha;
 
-          var totalX = mouseX;
-          var totalY = floatY + currentScrollY + mouseY;
+          const totalY = floatY + mouseOffsetY + currentScrollYOffset;
 
           sceneMotion.style.transform =
-            "perspective(900px) translate3d(" +
-            totalX.toFixed(2) + "px, " +
-            totalY.toFixed(2) + "px, 0) rotateX(" +
-            tiltX.toFixed(2) + "deg) rotateY(" +
-            tiltY.toFixed(2) + "deg)";
+            "translate3d(" +
+            translateX.toFixed(2) +
+            "px, " +
+            totalY.toFixed(2) +
+            "px, 0px) rotateX(" +
+            tiltX.toFixed(2) +
+            "deg) rotateY(" +
+            tiltY.toFixed(2) +
+            "deg)";
 
-          rafId = requestAnimationFrame(animateScene);
+          rafId = requestAnimationFrame(animateStudio);
         }
 
         function startAnimationLoop() {
           if (isPaused || document.hidden || rafId !== null) return;
           lastTimestamp = null;
-          rafId = requestAnimationFrame(animateScene);
+          rafId = requestAnimationFrame(animateStudio);
         }
 
-        // PC 마우스 이동 추적 (모바일 터치 포인터 제외)
-        window.addEventListener("pointermove", function (event) {
-          if (!isDesktopPointer || isPaused) return;
-          if (event.pointerType && event.pointerType !== "mouse") return;
+        // PC 마우스 이동 감지 (터치 포인터 제외)
+        window.addEventListener(
+          "pointermove",
+          function (event) {
+            if (isTouchEnvironment() || event.pointerType !== "mouse") {
+              targetPointerX = 0;
+              targetPointerY = 0;
+              return;
+            }
+            const halfW = window.innerWidth / 2 || 1;
+            const halfH = window.innerHeight / 2 || 1;
+            targetPointerX = clamp((event.clientX - halfW) / halfW, -1, 1);
+            targetPointerY = clamp((event.clientY - halfH) / halfH, -1, 1);
+          },
+          { passive: true }
+        );
 
-          var vw = window.innerWidth || 1;
-          var vh = window.innerHeight || 1;
-          var nx = (event.clientX / vw - 0.5) * 2;
-          var ny = (event.clientY / vh - 0.5) * 2;
-          targetNx = Math.min(Math.max(nx, -1), 1);
-          targetNy = Math.min(Math.max(ny, -1), 1);
-        }, { passive: true });
-
-        document.addEventListener("mouseleave", function () {
-          targetNx = 0;
-          targetNy = 0;
+        window.addEventListener("pointerleave", function () {
+          targetPointerX = 0;
+          targetPointerY = 0;
         });
 
-        // 움직임 멈춤/재생 버튼
+        // 움직임 멈춤 / 재생 토글 버튼
         motionToggleBtn.addEventListener("click", function () {
           isPaused = !isPaused;
+          updateMotionUI();
           if (isPaused) {
             stopAnimationLoop();
-            resetSceneTransform();
+            applyNeutralTransform();
           } else {
             startAnimationLoop();
           }
-          updateMotionUI();
         });
 
-        // 숨겨진 탭에서는 애니메이션 정지, 다시 보이면 재개
+        // OS prefers-reduced-motion 변경 대응
+        reducedMotionQuery.addEventListener("change", function (event) {
+          isPaused = event.matches;
+          updateMotionUI();
+          if (isPaused) {
+            stopAnimationLoop();
+            applyNeutralTransform();
+          } else {
+            startAnimationLoop();
+          }
+        });
+
+        // 숨겨진 탭에서는 애니메이션 정지, 복귀 시 재개
         document.addEventListener("visibilitychange", function () {
           if (document.hidden) {
             stopAnimationLoop();
@@ -1807,36 +1675,10 @@
           }
         });
 
-        // 시스템 prefers-reduced-motion 변경 감지
-        if (reducedMotionQuery.addEventListener) {
-          reducedMotionQuery.addEventListener("change", function (event) {
-            isPaused = event.matches;
-            if (isPaused) {
-              stopAnimationLoop();
-              resetSceneTransform();
-            } else {
-              startAnimationLoop();
-            }
-            updateMotionUI();
-          });
-        }
-
-        // 포인터 환경 변경 감지 (예: 태블릿 키보드/트랙패드 연결)
-        if (desktopPointerQuery.addEventListener) {
-          desktopPointerQuery.addEventListener("change", function (event) {
-            isDesktopPointer = event.matches;
-            if (!isDesktopPointer) {
-              targetNx = 0;
-              targetNy = 0;
-            }
-            updateMotionUI();
-          });
-        }
-
-        // 초기 상태 설정
+        // 초기 상태 반영
         updateMotionUI();
         if (isPaused) {
-          resetSceneTransform();
+          applyNeutralTransform();
         } else {
           startAnimationLoop();
         }

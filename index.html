@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="솔담대학교 경영정보학과 윤서하 데이터 분석 포트폴리오 (가상 샘플)" />
-  <title>윤서하 | 데이터 분석 포트폴리오 · 모아빛에너지 지원</title>
+  <meta name="description" content="육삼대학교 경영학과 임희수 영업·마케팅 포트폴리오 (삼성전자 영업 및 마케팅 사무원 지원)" />
+  <title>임희수 | 영업·마케팅 포트폴리오 · 삼성전자 지원</title>
   <style>
     :root {
       --cream-bg: #FAF7F0;
@@ -60,6 +60,13 @@
       cursor: pointer;
     }
 
+    /* 키보드 포커스 표시 강화 */
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--accent-amber);
+      outline-offset: 2px;
+    }
+
     .container {
       width: 100%;
       max-width: var(--container-max);
@@ -67,7 +74,7 @@
       padding: 0 22px;
     }
 
-    /* 상단 가상 이력 안내 배너 */
+    /* 상단 포트폴리오 안내 배너 */
     .fictional-banner {
       background-color: var(--green-deep);
       color: var(--cream-bg);
@@ -110,6 +117,7 @@
       font-weight: 800;
       font-size: 1.08rem;
       color: var(--green-deep);
+      border-radius: 8px;
     }
 
     .brand-mark {
@@ -135,8 +143,9 @@
       font-size: 0.95rem;
       font-weight: 600;
       color: var(--text-muted);
-      padding: 6px 2px;
+      padding: 6px 4px;
       border-bottom: 2px solid transparent;
+      border-radius: 4px;
       transition: color 0.2s ease, border-color 0.2s ease;
     }
 
@@ -232,6 +241,7 @@
     }
 
     .btn-primary {
+      display: inline-block;
       background-color: var(--green-deep);
       color: var(--cream-bg);
       border: 1px solid var(--green-deep);
@@ -247,6 +257,7 @@
     }
 
     .btn-secondary {
+      display: inline-block;
       background-color: var(--cream-card);
       color: var(--green-deep);
       border: 1px solid var(--green-deep);
@@ -403,6 +414,8 @@
     }
 
     .project-card {
+      width: 100%;
+      min-width: 0;
       background-color: var(--cream-card);
       border: 1px solid var(--green-border);
       border-radius: var(--radius-lg);
@@ -779,21 +792,46 @@
         padding: 26px 22px;
       }
     }
+
+    /* 화면 폭 600px 이하 모바일 전용 카드 1열 최적화 */
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .project-card {
+        width: 100%;
+        padding: 20px;
+      }
+
+      .modal-dialog {
+        padding: 22px 18px;
+      }
+    }
   </style>
 </head>
 <body>
-  <!-- 가상 포트폴리오 안내 배너 -->
+  <!-- 상단 포트폴리오 안내 배너 -->
   <div class="fictional-banner" role="note">
-    <span>가상 포트폴리오 안내</span>
-    본 페이지의 인물(윤서하), 소속 학교, 인턴·수상 이력 및 모든 프로젝트 수치는 포트폴리오 예시를 위해 창작된 가상 정보입니다.
+    <span>영업·마케팅 포트폴리오</span>
+    육삼대학교 경영학과 임희수 · 삼성전자 영업 및 마케팅 사무원 직무 지원 포트폴리오입니다. (연락처는 공개용 예시 이메일 표기)
   </div>
 
   <!-- 상단 헤더 -->
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#about" class="brand" aria-label="윤서하 포트폴리오 홈">
-        <span class="brand-mark" aria-hidden="true">서하</span>
-        <span>윤서하 · Data Portfolio</span>
+      <a href="#about" class="brand" aria-label="임희수 포트폴리오 홈">
+        <span class="brand-mark" aria-hidden="true">희수</span>
+        <span>임희수 · Sales &amp; Marketing</span>
       </a>
 
       <button
@@ -802,6 +840,7 @@
         id="menuToggle"
         aria-expanded="false"
         aria-controls="primaryNav"
+        aria-label="메뉴 열기"
       >
         메뉴 ☰
       </button>
@@ -818,41 +857,41 @@
     </div>
   </header>
 
-  <main>
+  <main id="mainContent">
     <!-- 소개 영역 -->
     <section id="about" class="hero-section">
       <div class="container hero-grid">
         <!-- 좌측 소개 텍스트 -->
         <div class="hero-copy">
-          <div class="eyebrow">솔담대학교 경영정보학과 · 모아빛에너지 데이터 분석 직무 지원</div>
+          <div class="eyebrow">육삼대학교 경영학과 · 삼성전자 영업 및 마케팅 사무원 지원</div>
           <h1 class="hero-title">
-            데이터의 흐름 속에서<br />
-            지속 가능한 에너지의 해답을 찾는<br />
-            윤서하입니다.
+            현장의 고객 데이터로<br />
+            팔리는 이유를 설계하는<br />
+            임희수입니다.
           </h1>
           <p class="hero-desc">
-            경영정보학(MIS)의 비즈니스 문제 해결 시각과 데이터 분석 역량을 결합해,
-            복잡한 전력·기상·운영 데이터를 의사결정 가능한 인사이트로 바꿉니다.
-            <strong>여울데이터랩</strong> 인턴십과 <strong>별숲 데이터 챌린지</strong> 경험을 바탕으로
-            <strong>모아빛에너지</strong>의 분산에너지 예측 및 고객 데이터 고도화에 기여하고자 합니다.
+            경영학 전공으로 다진 시장·채널 분석 역량과 현장 실무 경험을 바탕으로,
+            고객의 구매 여정과 POS 판매 데이터를 연결해 실질적인 매출 성장을 만듭니다.
+            <strong>CJ제일제당</strong> 리테일채널마케팅 인턴십과 <strong>제47회 HS애드 대학생 광고대상</strong> 수상 경험을 통해
+            <strong>삼성전자</strong>의 영업 및 마케팅 경쟁력 강화에 기여하겠습니다.
           </p>
 
           <div class="hero-meta-box" aria-label="지원자 핵심 요약">
             <div class="hero-meta-item">
               <strong>전공 및 소속</strong>
-              솔담대학교 경영정보학과 (4학년)
+              육삼대학교 경영학과 (4학년)
             </div>
             <div class="hero-meta-item">
               <strong>지원 기업 · 희망 직무</strong>
-              모아빛에너지 · 에너지 데이터 분석
+              삼성전자 · 영업 및 마케팅 사무원
             </div>
             <div class="hero-meta-item">
               <strong>인턴 경험</strong>
-              여울데이터랩 데이터 분석 인턴
+              CJ제일제당 · 롯데칠성음료 인턴
             </div>
             <div class="hero-meta-item">
-              <strong>수상 및 대회</strong>
-              별숲 데이터 챌린지 본선 우수상
+              <strong>수상 내역</strong>
+              HS애드 대학생 광고대상 우수상
             </div>
           </div>
 
@@ -862,11 +901,11 @@
           </div>
 
           <p class="hero-disclaimer">
-            ※ 모든 학력, 기업명, 대회명, 프로젝트 수치는 시연용 가상 설정입니다.
+            ※ 개인정보 보호를 위해 학번·상세 주소는 제외하였으며, 공개용 이메일(heesoo.lim@example.com)을 사용했습니다.
           </p>
         </div>
 
-        <!-- 우측(모바일 하단) 데이터 작업실 일러스트 -->
+        <!-- 우측(모바일 하단) 영업·마케팅 데이터 작업실 일러스트 -->
         <div class="studio-column">
           <div class="motion-toolbar">
             <span class="motion-status" id="motionStatus">
@@ -892,13 +931,12 @@
                 aria-labelledby="studioSvgTitle studioSvgDesc"
                 xmlns="http://www.w3.org/2000/svg"
               >
-                <title id="studioSvgTitle">윤서하의 귀여운 데이터 작업실 일러스트</title>
+                <title id="studioSvgTitle">임희수의 영업·마케팅 분석 작업실 일러스트</title>
                 <desc id="studioSvgDesc">
                   나무 책상 위에 듀얼 모니터, 둥근 캐릭터, 초록 식물 화분, 머그컵이 놓여 있는 입체감 있는 작업실 그림입니다.
                 </desc>
 
                 <defs>
-                  <!-- 입체 그림자 필터 -->
                   <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
                     <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#163A28" flood-opacity="0.16" />
                   </filter>
@@ -906,32 +944,27 @@
                     <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#163A28" flood-opacity="0.14" />
                   </filter>
 
-                  <!-- 배경 원형 그라데이션 -->
                   <radialGradient id="roomGlow" cx="50%" cy="42%" r="52%">
                     <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95" />
                     <stop offset="100%" stop-color="#DCE8DF" stop-opacity="0.45" />
                   </radialGradient>
 
-                  <!-- 모니터 화면 그라데이션 -->
                   <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stop-color="#1A422E" />
                     <stop offset="100%" stop-color="#10291D" />
                   </linearGradient>
 
-                  <!-- 나무 책상 상판 그라데이션 -->
                   <linearGradient id="deskTopGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                     <stop offset="0%" stop-color="#DFAC78" />
                     <stop offset="100%" stop-color="#C68B53" />
                   </linearGradient>
 
-                  <!-- 나무 책상 앞면 두께 그라데이션 -->
                   <linearGradient id="deskEdgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="#A86E3B" />
                     <stop offset="50%" stop-color="#B97D47" />
                     <stop offset="100%" stop-color="#9A6232" />
                   </linearGradient>
 
-                  <!-- 둥근 캐릭터 스웨터 & 피부 그라데이션 -->
                   <linearGradient id="sweaterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
                     <stop offset="0%" stop-color="#2B694A" />
                     <stop offset="100%" stop-color="#183F2C" />
@@ -941,7 +974,6 @@
                     <stop offset="100%" stop-color="#F2D7BD" />
                   </radialGradient>
 
-                  <!-- 화분 & 잎 그라데이션 -->
                   <linearGradient id="potGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stop-color="#E59A68" />
                     <stop offset="100%" stop-color="#BD6F40" />
@@ -951,7 +983,6 @@
                     <stop offset="100%" stop-color="#1F5439" />
                   </linearGradient>
 
-                  <!-- 머그컵 그라데이션 -->
                   <linearGradient id="mugGrad" x1="0%" y1="0%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="#FFFDF8" />
                     <stop offset="100%" stop-color="#E6DEC8" />
@@ -964,19 +995,15 @@
                 <circle cx="384" cy="68" r="14" fill="#E3C39D" opacity="0.55" />
                 <rect x="64" y="102" width="38" height="8" rx="4" fill="#C4D6C9" opacity="0.55" />
 
-                <!-- 왼쪽 모니터 (에너지 발전량 차트) -->
+                <!-- 왼쪽 모니터 (채널별 매출 추이 차트) -->
                 <g filter="url(#itemShadow)">
-                  <!-- 스탠드 기둥 & 받침 -->
                   <rect x="131" y="196" width="14" height="34" rx="4" fill="#8EA396" />
                   <ellipse cx="138" cy="231" rx="28" ry="6" fill="#6F8678" />
-                  <!-- 베젤 -->
                   <rect x="64" y="96" width="148" height="104" rx="14" fill="#23372D" />
                   <rect x="72" y="104" width="132" height="86" rx="9" fill="url(#screenGrad)" />
-                  <!-- 화면 상단 도트 -->
                   <circle cx="84" cy="114" r="3" fill="#E69A68" />
                   <circle cx="94" cy="114" r="3" fill="#F2D08A" />
                   <circle cx="104" cy="114" r="3" fill="#77C39A" />
-                  <!-- 막대 그래프 & 추세선 -->
                   <rect x="86" y="154" width="14" height="24" rx="3" fill="#4E9E75" />
                   <rect x="107" y="142" width="14" height="36" rx="3" fill="#74C49B" />
                   <rect x="128" y="132" width="14" height="46" rx="3" fill="#A9E0C1" />
@@ -985,13 +1012,12 @@
                   <circle cx="184" cy="114" r="4" fill="#F3C97B" />
                 </g>
 
-                <!-- 오른쪽 모니터 (데이터 파이프라인 & 지표) -->
+                <!-- 오른쪽 모니터 (고객 세그먼트 & 캠페인 지표) -->
                 <g filter="url(#itemShadow)">
                   <rect x="313" y="196" width="14" height="34" rx="4" fill="#8EA396" />
                   <ellipse cx="320" cy="231" rx="28" ry="6" fill="#6F8678" />
                   <rect x="246" y="96" width="148" height="104" rx="14" fill="#23372D" />
                   <rect x="254" y="104" width="132" height="86" rx="9" fill="url(#screenGrad)" />
-                  <!-- 데이터 블록 카드 -->
                   <rect x="266" y="116" width="48" height="24" rx="5" fill="#2D6A4F" />
                   <rect x="272" y="123" width="26" height="4" rx="2" fill="#FAF7F0" />
                   <rect x="272" y="131" width="34" height="3" rx="1.5" fill="#A9E0C1" />
@@ -1007,48 +1033,32 @@
 
                 <!-- 중앙 둥근 캐릭터 -->
                 <g filter="url(#itemShadow)">
-                  <!-- 몸통 (짙은 초록 스웨터) -->
                   <path d="M184 234 C184 198, 276 198, 276 234 Z" fill="url(#sweaterGrad)" />
                   <path d="M214 205 L230 220 L246 205" fill="none" stroke="#FAF7F0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-
-                  <!-- 둥근 머리 -->
                   <circle cx="230" cy="166" r="38" fill="url(#faceGrad)" />
-
-                  <!-- 단정한 짙은 갈색 둥근 헤어 -->
                   <path
                     d="M192 162 C192 134, 212 122, 232 122 C253 122, 269 136, 268 162 C263 148, 250 142, 234 142 C216 142, 202 149, 192 162 Z"
                     fill="#2D2926"
                   />
-                  <!-- 귀여운 옆머리 포인트 -->
                   <circle cx="256" cy="133" r="9" fill="#2D2926" />
-
-                  <!-- 둥근 안경 -->
                   <circle cx="217" cy="168" r="10.5" fill="rgba(255,255,255,0.25)" stroke="#163A28" stroke-width="2.4" />
                   <circle cx="243" cy="168" r="10.5" fill="rgba(255,255,255,0.25)" stroke="#163A28" stroke-width="2.4" />
                   <line x1="227.5" y1="168" x2="232.5" y2="168" stroke="#163A28" stroke-width="2.4" />
-
-                  <!-- 눈 & 미소 & 볼터치 -->
                   <circle cx="217" cy="168" r="2.7" fill="#182920" />
                   <circle cx="243" cy="168" r="2.7" fill="#182920" />
                   <ellipse cx="206" cy="177" rx="4.5" ry="2.6" fill="#E89B84" opacity="0.65" />
                   <ellipse cx="254" cy="177" rx="4.5" ry="2.6" fill="#E89B84" opacity="0.65" />
                   <path d="M224 181 Q230 186 236 181" fill="none" stroke="#182920" stroke-width="2.3" stroke-linecap="round" />
-
-                  <!-- 책상 위 귀여운 둥근 손 -->
                   <ellipse cx="205" cy="233" rx="10" ry="6.5" fill="#F6DEC6" />
                   <ellipse cx="255" cy="233" rx="10" ry="6.5" fill="#F6DEC6" />
                 </g>
 
                 <!-- 나무 책상 -->
                 <g filter="url(#softShadow)">
-                  <!-- 책상 다리 -->
                   <rect x="64" y="252" width="16" height="76" rx="6" fill="#9A6232" />
                   <rect x="380" y="252" width="16" height="76" rx="6" fill="#9A6232" />
-                  <!-- 책상 상판 -->
                   <rect x="34" y="230" width="392" height="16" rx="8" fill="url(#deskTopGrad)" />
-                  <!-- 책상 앞면 두께 -->
                   <rect x="38" y="242" width="384" height="14" rx="6" fill="url(#deskEdgeGrad)" />
-                  <!-- 나무결 디테일 -->
                   <line x1="76" y1="237" x2="148" y2="237" stroke="#B67943" stroke-width="2" stroke-linecap="round" opacity="0.6" />
                   <line x1="305" y1="237" x2="375" y2="237" stroke="#B67943" stroke-width="2" stroke-linecap="round" opacity="0.6" />
                 </g>
@@ -1058,25 +1068,19 @@
 
                 <!-- 왼쪽 화분 & 식물 -->
                 <g filter="url(#itemShadow)">
-                  <!-- 식물 잎사귀 -->
                   <path d="M74 202 C56 186, 54 166, 72 162 C82 174, 80 190, 74 202 Z" fill="url(#leafGrad)" />
                   <path d="M78 202 C96 184, 102 164, 84 158 C73 170, 74 188, 78 202 Z" fill="url(#leafGrad)" />
                   <path d="M76 200 C68 178, 72 152, 80 148 C87 156, 84 180, 76 200 Z" fill="#58A87E" />
-                  <!-- 화분 몸체 -->
                   <path d="M58 200 L94 200 L89 231 L63 231 Z" fill="url(#potGrad)" />
                   <rect x="55" y="196" width="42" height="7" rx="3.5" fill="#EC9F6E" />
                 </g>
 
                 <!-- 오른쪽 머그컵 & 김 -->
                 <g filter="url(#itemShadow)">
-                  <!-- 따뜻한 김 곡선 -->
                   <path d="M378 192 Q373 184 378 176" fill="none" stroke="#89A896" stroke-width="2.2" stroke-linecap="round" />
                   <path d="M388 190 Q393 182 388 174" fill="none" stroke="#89A896" stroke-width="2.2" stroke-linecap="round" />
-                  <!-- 머그 손잡이 -->
                   <path d="M398 206 C408 206, 408 224, 398 224" fill="none" stroke="#1F4E37" stroke-width="4" stroke-linecap="round" />
-                  <!-- 머그 본체 -->
                   <rect x="368" y="200" width="30" height="31" rx="7" fill="url(#mugGrad)" stroke="#C4D6C9" stroke-width="1.5" />
-                  <!-- 짙은 초록 띠 포인트 -->
                   <rect x="369" y="211" width="28" height="7" fill="#1F4E37" />
                 </g>
               </svg>
@@ -1084,7 +1088,7 @@
           </div>
 
           <p class="illustration-caption">
-            <strong>일러스트 의미:</strong> 듀얼 모니터의 발전량 추이 차트와 데이터 파이프라인은 복잡한 에너지 데이터를 구조화해 해답을 찾는 분석 과정을, 둥근 캐릭터와 초록 식물은 사람을 향한 따뜻한 시선과 지속 가능한 에너지 가치를, 나무 책상 위 머그컵은 꾸준한 탐구의 일상을 상징합니다.
+            <strong>일러스트 의미:</strong> 듀얼 모니터의 채널별 매출 추이 그래프와 고객 세그먼트 지표는 현장 데이터를 근거로 영업·마케팅 전략을 세우는 과정을, 둥근 캐릭터와 초록 식물은 고객을 향한 세심한 소통과 지속 가능한 브랜드 성장을, 나무 책상 위 머그컵은 꾸준한 시장 탐구의 일상을 상징합니다.
           </p>
         </div>
       </div>
@@ -1095,9 +1099,9 @@
       <div class="container">
         <div class="section-header">
           <p class="section-kicker">Featured Projects</p>
-          <h2 class="section-title">주요 데이터 분석 프로젝트</h2>
+          <h2 class="section-title">주요 영업·마케팅 프로젝트</h2>
           <p class="section-subtitle">
-            각 프로젝트의 <strong>상세 보기</strong>를 누르면 분석 배경, 방법론, 핵심 인사이트를 확인할 수 있습니다.
+            각 프로젝트의 <strong>상세 보기</strong>를 누르면 문제 배경, 실행 방법, 핵심 성과를 확인할 수 있습니다.
           </p>
         </div>
 
@@ -1105,17 +1109,17 @@
           <!-- 프로젝트 1 -->
           <article class="project-card">
             <div>
-              <span class="project-badge">모아빛에너지 제안형 캡스톤</span>
-              <h3 class="project-title">태양광·풍력 발전량 단기 예측 및 이상 탐지 대시보드</h3>
+              <span class="project-badge">삼성전자 제안형 프로젝트</span>
+              <h3 class="project-title">갤럭시 AI 생태계 체험 기반 리테일 매장 구매 전환율 제고 전략</h3>
               <p class="project-summary">
-                기상청 공공 예보 데이터와 과거 발전소 출력 로그를 결합해 24시간 발전량을 예측하고, 설비 출력 저하 구간을 조기에 포착하는 시각화 모델을 구축했습니다.
+                오프라인 매장 체험존 방문 고객의 이탈 요인을 분석하고, 대학생·직장인·가족 고객군별 맞춤형 기기 연동 번들 프로모션 및 매장 상담 가이드를 설계했습니다.
               </p>
-              <div class="project-metric">예측 오차(MAPE) 기존 기준선 대비 4.8%p 개선</div>
-              <ul class="tag-list" aria-label="사용 기술">
-                <li class="tag">Python</li>
-                <li class="tag">LightGBM</li>
-                <li class="tag">SQL</li>
-                <li class="tag">Streamlit</li>
+              <div class="project-metric">체험존 연계 프로모션 적용 시 예상 구매 전환율 +14.2%p 제고</div>
+              <ul class="tag-list" aria-label="사용 도구 및 역량">
+                <li class="tag">리테일 채널 전략</li>
+                <li class="tag">고객 여정 분석</li>
+                <li class="tag">Excel</li>
+                <li class="tag">제안서 기획</li>
               </ul>
             </div>
             <button type="button" class="detail-btn" data-project-id="0">상세 보기</button>
@@ -1124,17 +1128,17 @@
           <!-- 프로젝트 2 -->
           <article class="project-card">
             <div>
-              <span class="project-badge">여울데이터랩 인턴십</span>
-              <h3 class="project-title">수요반응(DR) 참여 사업장 세분화 및 이탈 방지 모델</h3>
+              <span class="project-badge">CJ제일제당 인턴십</span>
+              <h3 class="project-title">편의점·대형마트 채널별 POS 데이터 분석 및 판촉 효율 최적화</h3>
               <p class="project-summary">
-                여울데이터랩 인턴 기간 동안 시간대별 전력 감축 이행률과 정산 패턴을 분석해 사업장을 4개 유형으로 군집화하고, 맞춤형 알림 시나리오를 설계했습니다.
+                CJ제일제당 리테일채널마케팅 인턴 기간 동안 최근 6개월 점포별 판매량과 재고회전율을 분석해 상권을 4개 군집으로 나누고, 차별화된 판촉 운영안을 제안했습니다.
               </p>
-              <div class="project-metric">핵심 감축 참여군 유지율 +12.4% 개선 시나리오 도출</div>
-              <ul class="tag-list" aria-label="사용 기술">
+              <div class="project-metric">상권별 맞춤형 판촉 배분으로 프로모션 ROAS 18.5% 개선</div>
+              <ul class="tag-list" aria-label="사용 도구 및 역량">
+                <li class="tag">POS 데이터 분석</li>
+                <li class="tag">Excel 파워쿼리</li>
                 <li class="tag">SQL</li>
-                <li class="tag">Python</li>
-                <li class="tag">K-Means</li>
-                <li class="tag">Tableau</li>
+                <li class="tag">채널 판촉 기획</li>
               </ul>
             </div>
             <button type="button" class="detail-btn" data-project-id="1">상세 보기</button>
@@ -1143,17 +1147,17 @@
           <!-- 프로젝트 3 -->
           <article class="project-card">
             <div>
-              <span class="project-badge">별숲 데이터 챌린지 우수상</span>
-              <h3 class="project-title">도시 생활권 전력 피크 완화를 위한 ESS 우선 입지 분석</h3>
+              <span class="project-badge">제47회 HS애드 대학생 광고대상 우수상</span>
+              <h3 class="project-title">Z세대 1인 가구 타깃 스마트홈 가전 O2O 마케팅 캠페인</h3>
               <p class="project-summary">
-                별숲 데이터 챌린지에서 상업·주거 혼합 지역의 시간대별 부하 집중도를 공간 데이터로 분석해 에너지저장장치(ESS) 배치 우선순위를 제안했습니다.
+                초기 구매 장벽으로 가전 구매를 망설이는 2030 1인 가구를 대상으로, 온라인 라이프스타일 진단과 오프라인 팝업 체험을 결합한 옴니채널 캠페인을 기획했습니다.
               </p>
-              <div class="project-metric">상위 15% 혼잡 격자 선별로 피크 부하 9.2% 완화 추정</div>
-              <ul class="tag-list" aria-label="사용 기술">
-                <li class="tag">Python</li>
-                <li class="tag">GeoPandas</li>
-                <li class="tag">시계열 분석</li>
-                <li class="tag">QGIS</li>
+              <div class="project-metric">제47회 HS애드 대학생 광고대상 기획서 부문 우수상 수상</div>
+              <ul class="tag-list" aria-label="사용 도구 및 역량">
+                <li class="tag">IMC 캠페인</li>
+                <li class="tag">FGI · 설문분석</li>
+                <li class="tag">O2O 프로모션</li>
+                <li class="tag">스토리텔링</li>
               </ul>
             </div>
             <button type="button" class="detail-btn" data-project-id="2">상세 보기</button>
@@ -1167,62 +1171,62 @@
       <div class="container">
         <div class="section-header">
           <p class="section-kicker">Core Competencies</p>
-          <h2 class="section-title">데이터 &amp; 경영정보 역량</h2>
+          <h2 class="section-title">영업관리 &amp; 마케팅 역량</h2>
           <p class="section-subtitle">
-            데이터 추출부터 예측 모델링, 현업 의사결정 시각화까지 전 과정을 연결합니다.
+            현장 영업 지표 관리부터 소비자 인사이트 도출, 설득력 있는 제안서 작성까지 연결합니다.
           </p>
         </div>
 
         <div class="skills-grid">
           <div class="skill-card">
-            <h3>데이터 분석 및 예측 모델링</h3>
+            <h3>POS 매출 분석 및 영업 실적 관리</h3>
             <p>
-              시계열 분해, 회귀 및 트리 기반 앙상블 모델을 활용해 발전량·수요량 변동을 예측하고, 통계적 가설검정으로 개선 효과를 객관적으로 검증합니다.
+              채널·점포별 매출 추이와 재고회전율을 정밀하게 집계하여 부진 상권의 원인을 파악하고, 주간·월간 영업 회의에 바로 활용 가능한 리포트를 구조화합니다.
             </p>
             <ul class="tag-list">
-              <li class="tag">Python (Pandas · NumPy)</li>
-              <li class="tag">Scikit-learn</li>
-              <li class="tag">LightGBM</li>
-              <li class="tag">통계 가설검정</li>
+              <li class="tag">Excel (피벗 · 파워쿼리)</li>
+              <li class="tag">컴퓨터활용능력 1급</li>
+              <li class="tag">POS 실적 분석</li>
+              <li class="tag">재고·매출 KPI 관리</li>
             </ul>
           </div>
 
           <div class="skill-card">
-            <h3>데이터베이스 및 전처리 자동화</h3>
+            <h3>데이터 기반 타깃 세분화 및 조사 분석</h3>
             <p>
-              대용량 시계열 센서 로그의 결측치·이상치를 정제하고, 윈도우 함수와 CTE를 활용한 효율적인 SQL 쿼리로 분석 마트를 구성합니다.
+              SQL과 통계 조사 기법을 활용해 고객 구매 패턴(RFM)과 설문 응답 데이터를 교차 분석하고, 객관적인 수치에 기반한 마케팅 타깃팅 전략을 세웁니다.
             </p>
             <ul class="tag-list">
-              <li class="tag">PostgreSQL / MySQL</li>
-              <li class="tag">SQL 윈도우 함수</li>
-              <li class="tag">데이터 품질 검증</li>
-              <li class="tag">Git 버전 관리</li>
+              <li class="tag">SQL 데이터 추출</li>
+              <li class="tag">사회조사분석사 2급</li>
+              <li class="tag">RFM 고객 세분화</li>
+              <li class="tag">소비자 설문 설계</li>
             </ul>
           </div>
 
           <div class="skill-card">
-            <h3>BI 대시보드 및 인사이트 시각화</h3>
+            <h3>O2O 프로모션 및 디지털 캠페인 운영</h3>
             <p>
-              실무자가 한눈에 핵심 KPI와 이상 징후를 파악할 수 있도록 직관적인 대시보드와 스토리텔링 중심의 분석 보고서를 설계합니다.
+              온라인 유입부터 오프라인 매장 체험·구매 전환까지 이어지는 옴니채널 고객 여정을 설계하고, GA4 및 대시보드 지표로 캠페인 성과를 점검합니다.
             </p>
             <ul class="tag-list">
-              <li class="tag">Tableau</li>
-              <li class="tag">Power BI</li>
-              <li class="tag">Streamlit</li>
-              <li class="tag">KPI 설계</li>
+              <li class="tag">Google Analytics 4</li>
+              <li class="tag">Tableau 시각화</li>
+              <li class="tag">O2O 프로모션 기획</li>
+              <li class="tag">SNS 바이럴 모니터링</li>
             </ul>
           </div>
 
           <div class="skill-card">
-            <h3>경영정보학(MIS) 비즈니스 이해</h3>
+            <h3>B2B·B2C 제안 커뮤니케이션 및 협업</h3>
             <p>
-              솔담대학교 경영정보학과 전공을 통해 정보시스템 아키텍처, 운영 프로세스 최적화, 데이터 기반 수익·비용 구조 분석 역량을 길렀습니다.
+              육삼대학교 경영학과 전공 학습과 두 차례의 대기업 인턴십을 통해 유통 바이어·현장 영업사원·유관 부서와 원활하게 소통하며 설득력 있는 제안서를 작성합니다.
             </p>
             <ul class="tag-list">
-              <li class="tag">비즈니스 프로세스 분석</li>
-              <li class="tag">전력·ESG 도메인 학습</li>
-              <li class="tag">요구사항 정의</li>
-              <li class="tag">협업 문서화</li>
+              <li class="tag">영업·판촉 제안서</li>
+              <li class="tag">TOEIC 895 / OPIc IH</li>
+              <li class="tag">유관부서 커뮤니케이션</li>
+              <li class="tag">시장·경쟁사 리서치</li>
             </ul>
           </div>
         </div>
@@ -1233,41 +1237,51 @@
     <section id="activities" class="section">
       <div class="container">
         <div class="section-header">
-          <p class="section-kicker">Experience &amp; Activities</p>
-          <h2 class="section-title">활동 및 경험 기록</h2>
+          <p class="section-kicker">Experience &amp; Awards</p>
+          <h2 class="section-title">인턴십 및 수상 기록</h2>
           <p class="section-subtitle">
-            현업 데이터 실무와 데이터 경진대회, 학내 연구 활동을 통해 문제 해결 경험을 쌓았습니다.
+            대기업 영업·마케팅 현장 실무와 주요 광고·마케팅 공모전을 통해 실전 감각을 길렀습니다.
           </p>
         </div>
 
         <div class="timeline">
           <div class="timeline-item">
             <div class="timeline-top">
-              <h3 class="timeline-role">여울데이터랩 · 데이터 분석 인턴</h3>
-              <span class="timeline-period">2026.03 – 2026.08 (가상 이력)</span>
+              <h3 class="timeline-role">CJ제일제당 · 식품영업마케팅본부 리테일채널마케팅 인턴</h3>
+              <span class="timeline-period">2026.01 – 2026.06 (6개월)</span>
             </div>
             <p class="timeline-desc">
-              에너지·생활 데이터 분석팀 인턴으로 참여해 고객 이용 로그 정제 파이프라인을 보조하고, SQL 기반 주간 핵심 지표 리포트를 자동화했습니다. 수요반응(DR) 참여 사업장 세분화 분석을 수행해 운영팀에 맞춤형 리텐션 가이드를 제안했습니다.
+              전국 대형마트 및 편의점(CVS) 채널의 POS 판매 데이터와 행사 실적을 주간 단위로 집계·분석했습니다. 신제품 입점 매장 진열 가이드라인 점검과 현장 영업사원용 판촉 키트 제작을 지원하며, 행사 리포트 자동화로 주간 보고 준비 시간을 30% 단축했습니다.
             </p>
           </div>
 
           <div class="timeline-item">
             <div class="timeline-top">
-              <h3 class="timeline-role">별숲 데이터 챌린지 · 본선 우수상 (팀장)</h3>
-              <span class="timeline-period">2025.10 – 2025.11 (가상 이력)</span>
+              <h3 class="timeline-role">제47회 HS애드 대학생 광고대상 (Young Creator's Award) · 기획서 부문 우수상</h3>
+              <span class="timeline-period">2025.09 수상 (팀장)</span>
             </div>
             <p class="timeline-desc">
-              3인 팀의 팀장으로서 공공 전력 사용량, 기상 관측, 건축물 용도 데이터를 통합했습니다. 전력 피크 시간대 부하 집중 구역을 도출하는 공간·시계열 결합 모델을 설계해 본선 우수상을 수상했습니다.
+              4인 팀의 팀장으로서 Z세대 1인 가구의 스마트홈 가전 구매 장벽을 분석하고, 온라인 라이프스타일 진단 콘텐츠와 오프라인 팝업 체험을 결합한 O2O 리테일 캠페인을 기획해 기획서 부문 우수상을 수상했습니다.
             </p>
           </div>
 
           <div class="timeline-item">
             <div class="timeline-top">
-              <h3 class="timeline-role">솔담대학교 경영정보학과 · 데이터 학회 '인사이트랩' 학술부장</h3>
-              <span class="timeline-period">2024.09 – 2026.02 (가상 이력)</span>
+              <h3 class="timeline-role">롯데칠성음료 · 마케팅전략팀 브랜드마케팅 현장실습 인턴</h3>
+              <span class="timeline-period">2025.07 – 2025.08 (2개월)</span>
             </div>
             <p class="timeline-desc">
-              신입 부원 대상 SQL·Python 데이터 분석 기초 세션을 기획·진행하고, 재생에너지 및 스마트그리드 공공 데이터를 활용한 학기말 프로젝트 발표회를 운영했습니다.
+              2030 세대 타깃 시즌 음료 캠페인의 소비자 설문조사(420명) 설계 및 결과 분석을 담당했습니다. 경쟁사 편의점·온라인 채널 프로모션 동향을 주간 모니터링하고 오프라인 팝업스토어 현장 운영을 지원했습니다.
+            </p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-top">
+              <h3 class="timeline-role">2025 제일기획 아이디어 페스티벌 · 마케팅 전략 부문 본선 입상 (Finalist)</h3>
+              <span class="timeline-period">2025.06 입상</span>
+            </div>
+            <p class="timeline-desc">
+              오프라인 플래그십 스토어 방문 고객의 체험 이후 이탈을 줄이고 매장 내 구매 전환을 유도하는 맞춤형 O2O 프로모션 및 상담 프로세스를 제안하여 본선에 진출했습니다.
             </p>
           </div>
         </div>
@@ -1279,15 +1293,15 @@
       <div class="container">
         <div class="contact-box">
           <div>
-            <h2>모아빛에너지와 함께 성장할 준비가 되어 있습니다</h2>
+            <h2>삼성전자의 영업·마케팅 현장에서 가치를 더하겠습니다</h2>
             <p>
-              데이터로 에너지 효율과 고객 가치를 높이는 일에 대해 언제든 이야기 나누고 싶습니다.
+              현장 데이터 분석과 고객 중심 마케팅으로 실질적인 성과를 만드는 일에 대해 언제든 이야기 나누고 싶습니다.
               아래 이메일로 연락해 주시면 빠르게 회신드리겠습니다.
             </p>
           </div>
 
           <div class="contact-actions">
-            <a href="mailto:seoha@example.com" class="email-pill">seoha@example.com</a>
+            <a href="mailto:heesoo.lim@example.com" class="email-pill">heesoo.lim@example.com</a>
             <button type="button" class="copy-btn" id="copyEmailBtn">이메일 복사</button>
             <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
           </div>
@@ -1296,9 +1310,9 @@
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="siteFooter">
     <div class="container">
-      <p>© 2026 윤서하 (솔담대학교 경영정보학과) · 본 사이트의 모든 인물·소속·프로젝트 이력은 가상 샘플입니다.</p>
+      <p>© 2026 임희수 (육삼대학교 경영학과) · 삼성전자 영업 및 마케팅 사무원 지원 포트폴리오</p>
     </div>
   </footer>
 
@@ -1311,7 +1325,7 @@
     aria-labelledby="modalTitle"
     aria-hidden="true"
   >
-    <div class="modal-dialog">
+    <div class="modal-dialog" id="modalDialog">
       <div class="modal-header">
         <div>
           <span class="project-badge" id="modalBadge">프로젝트 구분</span>
@@ -1326,7 +1340,7 @@
       </div>
 
       <div class="modal-block">
-        <h4>2. 데이터 구성 및 분석 방법</h4>
+        <h4>2. 분석 및 실행 방법</h4>
         <p id="modalMethod"></p>
       </div>
 
@@ -1336,7 +1350,7 @@
       </div>
 
       <div class="modal-block">
-        <h4>4. 사용 기술 및 도구</h4>
+        <h4>4. 활용 도구 및 핵심 역량</h4>
         <ul class="tag-list" id="modalTags"></ul>
       </div>
     </div>
@@ -1344,21 +1358,30 @@
 
   <script>
     (function () {
-      /* 1. 모바일 내비게이션 메뉴 제어 */
+      /* 1. 모바일 내비게이션 메뉴 제어 (키보드 지원 포함) */
       const menuToggle = document.getElementById("menuToggle");
       const primaryNav = document.getElementById("primaryNav");
       const navLinks = document.querySelectorAll(".nav-link");
 
+      function setMobileMenuState(isOpen) {
+        if (!menuToggle || !primaryNav) return;
+        primaryNav.classList.toggle("is-open", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "메뉴 닫기" : "메뉴 열기");
+      }
+
       if (menuToggle && primaryNav) {
         menuToggle.addEventListener("click", function () {
-          const isOpen = primaryNav.classList.toggle("is-open");
-          menuToggle.setAttribute("aria-expanded", String(isOpen));
+          const nextState = !primaryNav.classList.contains("is-open");
+          setMobileMenuState(nextState);
+          if (nextState && navLinks.length > 0) {
+            navLinks[0].focus();
+          }
         });
 
         navLinks.forEach(function (link) {
           link.addEventListener("click", function () {
-            primaryNav.classList.remove("is-open");
-            menuToggle.setAttribute("aria-expanded", "false");
+            setMobileMenuState(false);
             navLinks.forEach(function (item) {
               item.classList.remove("active");
             });
@@ -1367,44 +1390,48 @@
         });
       }
 
-      /* 2. 프로젝트 상세 보기 모달 데이터 및 동작 */
+      /* 2. 프로젝트 상세 보기 모달 데이터 및 동작 (키보드 포커스 트랩 포함) */
       const projectDetails = [
         {
-          badge: "모아빛에너지 제안형 캡스톤",
-          title: "태양광·풍력 발전량 단기 예측 및 이상 탐지 대시보드",
+          badge: "삼성전자 제안형 프로젝트",
+          title: "갤럭시 AI 생태계 체험 기반 리테일 매장 구매 전환율 제고 전략",
           problem:
-            "기상 변화에 따라 변동성이 큰 분산형 재생에너지 발전소는 단기 출력 예측 오차가 커질수록 전력 계통 안정성과 정산 효율이 저하됩니다. 기존 단순 이동평균 방식은 급격한 일사량·풍속 변화를 충분히 반영하지 못했습니다.",
+            "오프라인 리테일 매장을 방문한 고객이 스마트폰·태블릿·웨어러블 기기를 개별적으로 체험한 뒤, 연동 활용 가치를 충분히 체감하지 못한 채 온라인 최저가 탐색으로 이탈하여 현장 구매 전환이 지연되는 문제를 해결하고자 했습니다.",
           method:
-            "시간별 기상 관측·예보 데이터(일사량, 운량, 기온, 풍속)와 인버터 출력 로그를 결합해 파생 변수를 생성하고, LightGBM 회귀 모델로 24시간 단기 발전량을 예측했습니다. 예측 신뢰구간을 벗어나는 구간은 자동 이상 알림 대상으로 분류했습니다.",
+            "매장 내 체험존 동선과 고객 유형(대학생·직장인·가족)별 주요 구매 장벽을 구조화하고, 고객 니즈에 따라 2~3개 기기 연동 시나리오를 즉시 시연할 수 있는 현장 상담 체크리스트와 단계별 번들 혜택 구조를 설계했습니다.",
           result:
-            "검증 데이터 기준 예측 오차(MAPE)를 기존 기준선 대비 4.8%p 낮췄으며, Streamlit 기반 운영 대시보드를 구현해 시간대별 발전 추이와 점검 필요 설비를 한눈에 파악할 수 있도록 설계했습니다.",
-          tags: ["Python", "LightGBM", "SQL", "Streamlit", "시계열 파생변수"]
+            "체험존 연계 프로모션 및 맞춤형 상담 프로세스 적용 시 예상 매장 구매 전환율을 기존 대비 +14.2%p 높일 수 있는 실행 시나리오와 영업사원용 리테일 가이드 프로토타입을 도출했습니다.",
+          tags: ["리테일 채널 전략", "고객 여정 분석", "Excel", "상담 프로세스 설계", "제안서 기획"]
         },
         {
-          badge: "여울데이터랩 인턴십",
-          title: "수요반응(DR) 참여 사업장 세분화 및 이탈 방지 모델",
+          badge: "CJ제일제당 인턴십",
+          title: "편의점·대형마트 채널별 POS 데이터 분석 및 판촉 효율 최적화",
           problem:
-            "여울데이터랩 인턴십 기간 중 일부 참여 사업장이 감축 요청에 반복적으로 미이행하거나 계약 갱신 시점에 이탈하는 현상이 확인되었습니다. 업종과 부하 패턴이 다른 사업장에 동일한 안내 방식을 적용하는 한계를 개선하고자 했습니다.",
+            "CJ제일제당 리테일채널마케팅 인턴 근무 당시, 상권 특성과 구매 주기가 다른 전국 편의점·대형마트 점포에 동일한 할인율의 프로모션을 일괄 적용해 일부 점포에서 판촉비 대비 매출 효율이 낮고 재고 편차가 발생하는 현상이 확인되었습니다.",
           method:
-            "SQL로 최근 12개월 감축 이행률, 피크 시간대 전력 사용 패턴, 알림 응답 속도를 집계한 뒤 K-Means 군집 분석으로 사업장을 4개 세그먼트로 분류했습니다. 군집별 이탈 위험 요인을 도출해 사전 리마인드 시나리오를 제안했습니다.",
+            "Excel 파워쿼리와 SQL로 최근 6개월 점포 유형별 POS 판매량, 행사 전후 매출 탄력도, 재고회전율을 집계한 뒤 점포를 4개 상권 군집(고반응·번들선호·신규유입·정체상권)으로 분류하여 차별화된 판촉 배분안을 수립했습니다.",
           result:
-            "감축 여력이 높으나 알림 반응이 늦은 '잠재 우수군'을 별도 도출해 맞춤형 사전 안내 시나리오를 설계했으며, 운영팀 시뮬레이션 기준 핵심 고객군 유지율 12.4% 개선 효과를 기대할 수 있는 안을 보고했습니다.",
-          tags: ["SQL", "Python", "K-Means", "Tableau", "코호트 분석"]
+            "고반응 상권에는 핵심 단품 집중 할인을, 번들선호 상권에는 연관 상품 교차 진열(Cross-Merchandising)을 적용하는 운영안을 제안하여 시뮬레이션 기준 프로모션 ROAS 18.5% 개선 효과를 도출했습니다.",
+          tags: ["POS 데이터 분석", "Excel 파워쿼리", "SQL", "상권 세분화", "채널 판촉 기획"]
         },
         {
-          badge: "별숲 데이터 챌린지 우수상",
-          title: "도시 생활권 전력 피크 완화를 위한 ESS 우선 입지 분석",
+          badge: "제47회 HS애드 대학생 광고대상 우수상",
+          title: "Z세대 1인 가구 타깃 스마트홈 가전 O2O 마케팅 캠페인",
           problem:
-            "별숲 데이터 챌린지에서 여름·겨울철 특정 시간대에 집중되는 도심 배전 부하 문제를 다루었습니다. 한정된 예산으로 에너지저장장치(ESS)를 설치할 때 피크 저감 효과가 가장 큰 우선 입지를 데이터로 선정해야 했습니다.",
+            "초기 구매 비용 부담과 스마트홈 기기 활용법에 대한 정보 부족으로 프리미엄 가전 구매를 망설이는 2030 1인 가구 잠재 고객의 브랜드 유입 및 첫 구매 전환을 높일 통합 마케팅 전략이 필요했습니다.",
           method:
-            "공공 전력 사용량, 건물 용도 면적, 기온 민감도 지표를 격자 단위로 결합해 시간대별 부하 집중 지수를 산출했습니다. GeoPandas와 QGIS로 고부하 밀집 구역을 시각화하고 우선순위 스코어링 모델을 구축했습니다.",
+            "팀장으로서 2030 1인 가구 표적집단면접(FGI)과 설문 데이터 분석을 총괄하여 핵심 구매 장벽을 도출하고, 모바일 라이프스타일 진단 콘텐츠로 취향을 파악한 뒤 인근 오프라인 팝업 체험 예약과 첫 구매 바우처로 연결하는 O2O 캠페인을 설계했습니다.",
           result:
-            "전체 대상 구역 중 상위 15% 핵심 혼잡 격자를 도출해 집중 배치 시 피크 부하를 약 9.2% 완화할 수 있는 시나리오를 제시했으며, 논리적 타당성과 시각화 완성도를 인정받아 본선 우수상을 수상했습니다.",
-          tags: ["Python", "GeoPandas", "QGIS", "공간 데이터 분석", "시각화"]
+            "소비자 데이터에 기반한 문제 정의의 명확성과 온·오프라인 연계 실행력의 완성도를 높이 평가받아 제47회 HS애드 대학생 광고대상(Young Creator's Award) 기획서 부문 우수상을 수상했습니다.",
+          tags: ["IMC 캠페인", "FGI · 설문분석", "O2O 프로모션", "타깃 마케팅", "스토리텔링"]
         }
       ];
 
+      const siteHeader = document.getElementById("siteHeader");
+      const mainContent = document.getElementById("mainContent");
+      const siteFooter = document.getElementById("siteFooter");
       const modal = document.getElementById("projectModal");
+      const modalDialog = document.getElementById("modalDialog");
       const modalBadge = document.getElementById("modalBadge");
       const modalTitle = document.getElementById("modalTitle");
       const modalProblem = document.getElementById("modalProblem");
@@ -1414,6 +1441,14 @@
       const modalCloseBtn = document.getElementById("modalCloseBtn");
       const detailButtons = document.querySelectorAll(".detail-btn");
       let lastFocusedButton = null;
+
+      function setBackgroundInert(isInert) {
+        [siteHeader, mainContent, siteFooter].forEach(function (el) {
+          if (el) {
+            el.inert = isInert;
+          }
+        });
+      }
 
       function openProjectModal(index) {
         const item = projectDetails[index];
@@ -1436,6 +1471,7 @@
         modal.classList.add("is-open");
         modal.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
+        setBackgroundInert(true);
         modalCloseBtn.focus();
       }
 
@@ -1444,6 +1480,7 @@
         modal.classList.remove("is-open");
         modal.setAttribute("aria-hidden", "true");
         document.body.style.overflow = "";
+        setBackgroundInert(false);
         if (lastFocusedButton) {
           lastFocusedButton.focus();
         }
@@ -1470,26 +1507,60 @@
       }
 
       document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape") {
-          closeProjectModal();
+        if (modal && modal.classList.contains("is-open")) {
+          if (event.key === "Escape") {
+            event.preventDefault();
+            closeProjectModal();
+            return;
+          }
+
+          if (event.key === "Tab" && modalDialog) {
+            const focusables = modalDialog.querySelectorAll(
+              'button:not([disabled]), [href], [tabindex]:not([tabindex="-1"])'
+            );
+            if (focusables.length > 0) {
+              const firstEl = focusables[0];
+              const lastEl = focusables[focusables.length - 1];
+              if (event.shiftKey && document.activeElement === firstEl) {
+                event.preventDefault();
+                lastEl.focus();
+              } else if (!event.shiftKey && document.activeElement === lastEl) {
+                event.preventDefault();
+                firstEl.focus();
+              }
+            }
+          }
+          return;
+        }
+
+        if (
+          event.key === "Escape" &&
+          primaryNav &&
+          primaryNav.classList.contains("is-open")
+        ) {
+          event.preventDefault();
+          setMobileMenuState(false);
+          if (menuToggle) {
+            menuToggle.focus();
+          }
         }
       });
 
       /* 3. 이메일 복사 기능 */
       const copyEmailBtn = document.getElementById("copyEmailBtn");
       const copyFeedback = document.getElementById("copyFeedback");
-      const emailText = "seoha@example.com";
+      const emailText = "heesoo.lim@example.com";
 
       if (copyEmailBtn && copyFeedback) {
         copyEmailBtn.addEventListener("click", function () {
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText(emailText).then(function () {
-              copyFeedback.textContent = "이메일 주소(seoha@example.com)가 클립보드에 복사되었습니다.";
+              copyFeedback.textContent = "이메일 주소(heesoo.lim@example.com)가 클립보드에 복사되었습니다.";
             }).catch(function () {
-              copyFeedback.textContent = "복사에 실패했습니다. seoha@example.com 주소를 직접 선택해 주세요.";
+              copyFeedback.textContent = "복사에 실패했습니다. heesoo.lim@example.com 주소를 직접 선택해 주세요.";
             });
           } else {
-            copyFeedback.textContent = "이메일 주소: seoha@example.com";
+            copyFeedback.textContent = "이메일 주소: heesoo.lim@example.com";
           }
         });
       }
@@ -1521,9 +1592,8 @@
         let lastTimestamp = null;
         let elapsedMs = 0;
 
-        // 목표값과 현재 보간값
-        let targetPointerX = 0; // -1 ~ 1
-        let targetPointerY = 0; // -1 ~ 1
+        let targetPointerX = 0;
+        let targetPointerY = 0;
         let currentPointerX = 0;
         let currentPointerY = 0;
         let currentScrollYOffset = 0;
@@ -1568,12 +1638,10 @@
             lastTimestamp = timestamp;
           }
 
-          // 프레임 드롭이나 탭 복귀 시 급격한 점프 방지 (최대 100ms)
           const deltaMs = Math.min(timestamp - lastTimestamp, 100);
           lastTimestamp = timestamp;
           elapsedMs += deltaMs;
 
-          // 시간 기반 지수 감쇠 보간 계수
           const lerpAlpha = 1 - Math.exp(-deltaMs * 0.008);
 
           // 1) 약 7초(7000ms) 주기로 위아래 5px 부유
@@ -1624,7 +1692,6 @@
           rafId = requestAnimationFrame(animateStudio);
         }
 
-        // PC 마우스 이동 감지 (터치 포인터 제외)
         window.addEventListener(
           "pointermove",
           function (event) {
@@ -1648,7 +1715,6 @@
           }
         });
 
-        // 움직임 멈춤 / 재생 토글 버튼
         motionToggleBtn.addEventListener("click", function () {
           isPaused = !isPaused;
           updateMotionUI();
@@ -1660,7 +1726,6 @@
           }
         });
 
-        // OS prefers-reduced-motion 변경 대응
         reducedMotionQuery.addEventListener("change", function (event) {
           isPaused = event.matches;
           updateMotionUI();
@@ -1672,7 +1737,6 @@
           }
         });
 
-        // 숨겨진 탭에서는 애니메이션 정지, 복귀 시 재개
         document.addEventListener("visibilitychange", function () {
           if (document.hidden) {
             stopAnimationLoop();
@@ -1681,7 +1745,6 @@
           }
         });
 
-        // 초기 상태 반영
         updateMotionUI();
         if (isPaused) {
           applyNeutralTransform();
